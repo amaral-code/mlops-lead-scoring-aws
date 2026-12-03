@@ -1,0 +1,82 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Onde a imagem fica e quem pode publicar (implantar uma vez, antes do servico)
+
+Parameters:
+  Repositorio:
+    Type: String
+    Default: amaral-code/mlops-lead-scoring-aws
+  ProvedorGitHub:
+    Type: String
+    Description: ARN do provedor OIDC do GitHub, que ja existe ou e criado na conta
+
+Resources:
+  Imagens:
+    Type: AWS::ECR::Repository
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      RepositoryName: novatech-score
+      # tag que nao muda: o que foi testado e o que roda
+      ImageTagMutability: IMMUTABLE
+      ImageScanningConfiguration:
+        ScanOnPush: true
+      EncryptionConfiguration:
+        EncryptionType: AES256
+      LifecyclePolicy:
+        LifecyclePolicyText: '{"rules":[{"rulePriority":1,"selection":{"tagStatus":"any","countType":"imageCountMoreThan","countNumber":5},"action":{"type":"expire"}}]}'
+
+  PapelDoGitHub:
+    Type: AWS::IAM::Role
+    Properties:
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !Ref ProvedorGitHub
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                # so o ambiente de producao, que pede aprovacao no GitHub
+                token.actions.githubusercontent.com:sub: !Sub "repo:${Repositorio}:environment:producao"
+      Policies:
+        - PolicyName: publicar
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: Entrar
+                Effect: Allow
+                Action: ecr:GetAuthorizationToken
+                # esta acao nao aceita recurso
+                Resource: "*"
+              - Sid: Enviar
+                Effect: Allow
+                Action:
+                  - ecr:BatchCheckLayerAvailability
+                  - ecr:BatchGetImage
+                  - ecr:CompleteLayerUpload
+                  - ecr:InitiateLayerUpload
+                  - ecr:PutImage
+                  - ecr:UploadLayerPart
+                Resource: !Sub "${Imagens.Arn}"
+              - Sid: Trocar
+                Effect: Allow
+                Action:
+                  - lambda:GetAlias
+                  - lambda:GetFunction
+                  - lambda:GetFunctionConfiguration
+                  - lambda:PublishVersion
+                  - lambda:UpdateAlias
+                  - lambda:UpdateFunctionCode
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:novatech-score*"
+              - Sid: Testar
+                Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !Sub "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:novatech-score:*"
+
+Outputs:
+  Papel:
+    Value: !Sub "${PapelDoGitHub.Arn}"
