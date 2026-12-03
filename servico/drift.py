@@ -15,7 +15,8 @@ MINIMO = 50
 def grupo(ref: dict, x) -> str:
     """Categoria, ou a faixa do número. O que o treino não viu vira 'outro'."""
     if "bordas" in ref:
-        return str(bisect_right(ref["bordas"], x))
+        # a borda é a chance de um lead do treino, e o registro guarda 6 casas: sem folga, ele cai no grupo vizinho
+        return str(bisect_right(ref["bordas"], x + 1e-6))
     return str(x) if str(x) in ref["contagem"] else "outro"
 
 

@@ -4,7 +4,7 @@ Gerado por `python -m treino.simular`. Fração de janelas com pelo menos um ala
 
 | Cenário | 50 leads, corte calibrado | 50 leads, PSI > 0,2 | 200 leads, corte calibrado | 200 leads, PSI > 0,2 |
 | --- | ---: | ---: | ---: | ---: |
-| nada | 0,2% | 84,4% | 1,6% | 0,0% |
+| nada | 0,2% | 84,8% | 1,6% | 0,0% |
 | canal | 16,6% | 98,0% | 99,6% | 80,8% |
 | porte | 100,0% | 100,0% | 100,0% | 100,0% |
 | demo | 1,2% | 100,0% | 100,0% | 100,0% |
@@ -18,7 +18,7 @@ Sem gabarito: ninguém sabe se houve mudança.
 
 | Mês | Leads | Alarme calibrado | PSI > 0,2 | Maior PSI |
 | --- | ---: | --- | --- | ---: |
-| 2026-01 | 157 | nenhum | nenhum | 0,118 |
+| 2026-01 | 157 | nenhum | nenhum | 0,119 |
 | 2026-02 | 168 | nenhum | nenhum | 0,067 |
 | 2026-03 | 284 | nenhum | nenhum | 0,037 |
 | 2026-04 | 247 | nenhum | nenhum | 0,063 |

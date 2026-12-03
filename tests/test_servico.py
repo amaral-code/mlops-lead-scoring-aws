@@ -26,6 +26,12 @@ def pipe():
 
 
 # paridade
+def test_arredondar_a_chance_nao_troca_o_grupo_do_drift():
+    ref = M["referencia"]["chance"]
+    assert [drift.grupo(ref, round(b, 6)) for b in ref["bordas"]] == [str(i + 1) for i in range(len(ref["bordas"]))]
+    assert all(drift.grupo(ref, math.nextafter(b, 0)) == drift.grupo(ref, b) for b in ref["bordas"])
+
+
 @pytest.mark.parametrize("corte, esperada", [("quente", "Quente"), ("morno", "Morno")])
 def test_ultimo_bit_nao_troca_a_faixa(corte, esperada):
     c = M["cortes"][corte]
