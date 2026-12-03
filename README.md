@@ -6,7 +6,7 @@
 
 O modelo do [projeto 14](https://github.com/amaral-code/lead-scoring-ml) vira uma API na Lambda, com Docker, portão de promoção, MLflow e monitor de drift. Leads sintéticos, do [gerador](https://github.com/amaral-code/novatech-data-generator) (01); a NovaTech é fictícia. É o projeto 19 da série.
 
-> **Rodou na AWS em 03/12/2026**, com a imagem da v1.1.0. O envio ao ECR foi feito à mão; o workflow de deploy existe, é manual e nunca rodou.
+> **Funcionando na AWS desde 03/12/2026**, com a imagem da v1.1.0. O envio ao ECR foi feito à mão; o workflow de deploy existe, é manual e nunca rodou.
 
 ## Problema
 
@@ -31,6 +31,15 @@ lead → URL assinada (IAM) → Lambda (FastAPI + Mangum) → score, faixa, 3 mo
 ```
 
 O [protocolo](docs/protocolo.md) foi commitado antes do código.
+
+## No ar
+
+| | |
+| --- | --- |
+| Serviços da AWS | Lambda em contêiner, ECR, Lambda URL com IAM, S3, EventBridge Scheduler, SNS, CloudWatch e CloudFormation |
+| Região | us-east-2 |
+| Estado em 03/12/2026 | a API responde a quem assina o pedido (não é pública), e o monitor está agendado a cada 28 dias |
+| Até quando | plano gratuito da AWS, que termina em junho de 2027 (antes, se o crédito acabar); depois a conta fecha, e os templates recriam tudo |
 
 ## Resultado
 
@@ -121,7 +130,7 @@ Implantar (**gera custo**): `infra/registro.yaml`, enviar a imagem ao ECR, `infr
 
 ## English
 
-Project 14's lead scoring model turned into a Lambda API for NovaTech, a fictional B2B SaaS: FastAPI in Docker, promotion gate, MLflow tracking, drift monitor and CI/CD. Project 19 of a series. **Deployed to AWS on 2026-12-03** (image pushed by hand; the manual deploy workflow has never run).
+Project 14's lead scoring model turned into a Lambda API for NovaTech, a fictional B2B SaaS: FastAPI in Docker, promotion gate, MLflow tracking, drift monitor and CI/CD. Project 19 of a series. **Live on AWS since 2026-12-03** (free plan, expected to last until June 2027; image pushed by hand; the manual deploy workflow has never run).
 
 **Solution.** The model is plain JSON (no pickle, no scikit-learn in the image), inputs are strictly validated, unknown categories score with a warning, predictions are stored without lead ids, and a new version is tested before the alias moves. The protocol was committed before the code.
 
