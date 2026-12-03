@@ -6,7 +6,7 @@
 
 O modelo do [projeto 14](https://github.com/amaral-code/lead-scoring-ml) vira uma API na Lambda, com Docker, portão de promoção, MLflow e monitor de drift. Leads sintéticos, do [gerador](https://github.com/amaral-code/novatech-data-generator) (01); a NovaTech é fictícia. É o projeto 19 da série.
 
-> **Nunca foi implantado na AWS.** O CI roda a imagem no emulador oficial da Lambda. O workflow de deploy existe, é manual e nunca rodou.
+> **Rodou na AWS em 03/12/2026**, com a imagem da v1.1.0. O envio ao ECR foi feito à mão; o workflow de deploy existe, é manual e nunca rodou.
 
 ## Problema
 
@@ -42,7 +42,7 @@ O [protocolo](docs/protocolo.md) foi commitado antes do código.
 
 | Cenário | 50 leads, corte calibrado | 50 leads, PSI > 0,2 | 200 leads, corte calibrado | 200 leads, PSI > 0,2 |
 | --- | ---: | ---: | ---: | ---: |
-| **nada mudou** | 0,2% | **84,4%** | 1,6% | 0,0% |
+| **nada mudou** | 0,2% | **84,8%** | 1,6% | 0,0% |
 | 30% viram Google Ads | 16,6% | 98,0% | 99,6% | 80,8% |
 | porte com valor novo | 100% | 100% | 100% | 100% |
 | pedido de demo sempre zero | 1,2% | 100% | 100% | 100% |
@@ -58,6 +58,21 @@ Deu o que o protocolo esperava. Três leituras:
 
 **4. Os testes pegam defeito.** Nove alterações propositais, uma a uma. Oito foram pegas de primeira. A nona, tirar a regra da taxa do portão, passou: o modelo com a chance dobrada já caía pela AUC. Entrou um teste só para ela, e agora as nove são pegas.
 
+**5. Na AWS de verdade.** API e monitor em us-east-2, chamados do Brasil:
+
+| O quê | Medido |
+| --- | --- |
+| Sem assinatura | 403 |
+| 8.000 leads | v1.0.0: 7.999 iguais ao cálculo local; **v1.1.0: todos**. Os 697 publicados no projeto 14, todos iguais nas duas |
+| Partida a frio (1 medida, v1.0.0) | 2,9 s na Lambda; 3,9 s para quem chama |
+| Tempo na Lambda, já quente | mediana de 39 ms; a maior, 1,2 s |
+| Tempo para quem chama, 1 lead | mediana de 0,8 s, com conexão nova a cada vez |
+| Memória da API na partida a frio | 77 MB de 512 MB |
+| Drift com 300 leads | 12 s, sem sinal |
+| Drift com cerca de 13 mil leads | **estourou os 5 minutos** |
+
+**A implantação achou dois defeitos.** O lead que sobrou saiu Quente no Windows e Morno na Lambda: o corte da faixa é a chance de um lead do treino, e os dois sistemas discordam no último bit. Corrigido com uma folga de 1e-9. No mesmo dia o CI parou por causa parecida: o grupo do score no drift mudava com o arredondamento. Folga de 1e-6, modelo e tabela refeitos, e cada correção tem um teste que falha sem ela.
+
 ## Recomendações
 
 1. **Medir o acerto com 90 dias de atraso**, além do drift. É a única forma de ver a conversão mudar.
@@ -66,7 +81,9 @@ Deu o que o protocolo esperava. Três leituras:
 
 ## Limites
 
-- **Nada rodou na AWS.** Custo, partida a frio, permissões, alarmes e deploy não foram medidos; os templates passaram no `cfn-lint` e em testes de texto.
+- **O deploy automático nunca rodou**, e os alarmes do 19 não foram disparados. Custo real, só na fatura.
+- **O monitor não aguenta janela muito grande:** o sorteio do corte cresce com o número de leads. Um mês da NovaTech tem até 319.
+- **A varredura do ECR** achou 4 registros altos, 2 CVEs no `rpm` da imagem base da AWS, que a API não usa; falta a imagem corrigida.
 - **A simulação sorteia do próprio treino:** o mundo real muda de mês a mês mesmo sem problema, e o alarme falso de verdade pode ser maior.
 - **Os cenários de drift são meus**, e os fortes são fáceis de ver.
 - **O portão mede na validação do treino**, com o mesmo período em que o C foi escolhido. O teste de 2026 não é reaberto.
@@ -77,7 +94,7 @@ Deu o que o protocolo esperava. Três leituras:
 
 | Workflow | Quando | O que faz |
 | --- | --- | --- |
-| CI | push e pull request | ruff, cfn-lint, 37 testes, treino e simulação refeitos e iguais, imagem no emulador da Lambda |
+| CI | push e pull request | ruff, cfn-lint, 40 testes, treino e simulação refeitos e iguais, imagem no emulador da Lambda |
 | Release | tag `v*` | testa de novo e publica o modelo, os templates e a imagem |
 | Deploy | manual, nunca executado | OIDC sem chave guardada; testa a versão nova antes de trocar o alias |
 | Dependabot | todo mês | pull request de dependências, testado pelo CI |
@@ -104,11 +121,11 @@ Implantar (**gera custo**): `infra/registro.yaml`, enviar a imagem ao ECR, `infr
 
 ## English
 
-Project 14's lead scoring model turned into a Lambda API for NovaTech, a fictional B2B SaaS: FastAPI in Docker, promotion gate, MLflow tracking, drift monitor and CI/CD. Project 19 of a series. **Never deployed to AWS:** CI runs the image on the official Lambda emulator; the manual deploy workflow has never run.
+Project 14's lead scoring model turned into a Lambda API for NovaTech, a fictional B2B SaaS: FastAPI in Docker, promotion gate, MLflow tracking, drift monitor and CI/CD. Project 19 of a series. **Deployed to AWS on 2026-12-03** (image pushed by hand; the manual deploy workflow has never run).
 
 **Solution.** The model is plain JSON (no pickle, no scikit-learn in the image), inputs are strictly validated, unknown categories score with a warning, predictions are stored without lead ids, and a new version is tested before the alias moves. The protocol was committed before the code.
 
-**Result.** The JSON matches scikit-learn on 8,000 leads (under 1e-9 at export) and all 697 scores, bands and reasons published in project 14. The gate blocked the four bad models agreed in advance. For drift, the usual PSI > 0.2 rule fires on **84.4%** of unchanged 50-lead windows; thresholds calibrated to window size keep false alarms at 0.2% (50 leads) and 1.6% (200 leads), and at 200 leads catch the four strong shifts in 99.6% to 100% of windows. The monitor cannot see conversion halving, as predicted, since inputs do not change; and with 50 leads it misses a zeroed demo flag. No alarms in the 11 real months of 2026, with no ground truth. Of nine deliberate mutations, eight were caught at first; the ninth exposed an untested gate rule, which now has its own test.
+**Result.** The JSON matches scikit-learn on 8,000 leads (under 1e-9 at export) and all 697 scores, bands and reasons published in project 14. The gate blocked the four bad models agreed in advance. For drift, the usual PSI > 0.2 rule fires on **84.8%** of unchanged 50-lead windows; thresholds calibrated to window size keep false alarms at 0.2% (50 leads) and 1.6% (200 leads), and at 200 leads catch the four strong shifts in 99.6% to 100% of windows. The monitor cannot see conversion halving, as predicted, since inputs do not change; and with 50 leads it misses a zeroed demo flag. On real AWS, 7,999 of 8,000 leads first matched the local result; the odd one exposed a last-bit float difference at a band cutoff. After the fix (v1.1.0, redeployed) all 8,000 match, as do all 697 from project 14. Warm Lambda median 39 ms, cold start 2.9 s; the drift monitor timed out at about 13,000 leads, far above a real month. No alarms in the 11 real months of 2026, with no ground truth. Of nine deliberate mutations, eight were caught at first; the ninth exposed an untested gate rule, which now has its own test.
 
 ## Licença · License
 
