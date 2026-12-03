@@ -1,0 +1,3 @@
+# o que vai na imagem: sem scikit-learn, sem pandas (boto3 já vem na imagem da Lambda)
+fastapi==0.165.0
+mangum==0.22.0
