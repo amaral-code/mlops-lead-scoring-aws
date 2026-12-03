@@ -7,7 +7,13 @@ Parameters:
     Default: amaral-code/mlops-lead-scoring-aws
   ProvedorGitHub:
     Type: String
-    Description: ARN do provedor OIDC do GitHub, que ja existe ou e criado na conta
+    Default: ""
+    Description: ARN do provedor OIDC do GitHub; vazio cria so o repositorio de imagens
+
+Conditions:
+  ComGitHub:
+    Fn::Not:
+      - Fn::Equals: [!Ref ProvedorGitHub, ""]
 
 Resources:
   Imagens:
@@ -27,6 +33,7 @@ Resources:
 
   PapelDoGitHub:
     Type: AWS::IAM::Role
+    Condition: ComGitHub
     Properties:
       MaxSessionDuration: 3600
       AssumeRolePolicyDocument:
@@ -79,4 +86,5 @@ Resources:
 
 Outputs:
   Papel:
+    Condition: ComGitHub
     Value: !Sub "${PapelDoGitHub.Arn}"
