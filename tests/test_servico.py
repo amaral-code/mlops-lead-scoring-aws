@@ -1,5 +1,6 @@
 import csv
 import json
+import math
 from pathlib import Path
 
 import boto3
@@ -25,6 +26,13 @@ def pipe():
 
 
 # paridade
+@pytest.mark.parametrize("corte, esperada", [("quente", "Quente"), ("morno", "Morno")])
+def test_ultimo_bit_nao_troca_a_faixa(corte, esperada):
+    c = M["cortes"][corte]
+    assert modelo.faixa(M, math.nextafter(c, 0)) == modelo.faixa(M, c) == esperada
+    assert modelo.faixa(M, c - 1e-6) != esperada
+
+
 def test_json_igual_ao_scikit_learn_nos_8000(pipe):
     d = D.leads()
     do_json = np.array([modelo.chance(M, x) for x in treinar.registros(d)])

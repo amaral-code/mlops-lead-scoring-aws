@@ -33,6 +33,8 @@ def chance(m: dict, lead: dict) -> float:
 
 
 def faixa(m: dict, p: float) -> str:
+    # o corte é a chance de um lead do treino: no último bit, Windows e Lambda discordavam da faixa dele
+    p += 1e-9
     return "Quente" if p >= m["cortes"]["quente"] else "Morno" if p >= m["cortes"]["morno"] else "Frio"
 
 
