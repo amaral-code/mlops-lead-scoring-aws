@@ -56,7 +56,7 @@ Deu o que o protocolo esperava. Três leituras:
 - **Com 50 leads, o corte calibrado quase não vê o pedido de demo zerado** (1,2%): zero pedidos em 50 é raro, mas acontece. Por isso a janela é de 28 dias (em 2026, de 157 a 319 leads por mês).
 - **Nos 11 meses reais de 2026, nenhum alarme.** Não há gabarito para dizer se está certo.
 
-**4. Os testes pegam defeito.** Nove alterações propositais, uma a uma, e os testes falharam em todas.
+**4. Os testes pegam defeito.** Nove alterações propositais, uma a uma. Oito foram pegas de primeira. A nona, tirar a regra da taxa do portão, passou: o modelo com a chance dobrada já caía pela AUC. Entrou um teste só para ela, e agora as nove são pegas.
 
 ## Recomendações
 
@@ -77,7 +77,7 @@ Deu o que o protocolo esperava. Três leituras:
 
 | Workflow | Quando | O que faz |
 | --- | --- | --- |
-| CI | push e pull request | ruff, cfn-lint, 36 testes, treino e simulação refeitos e iguais, imagem no emulador da Lambda |
+| CI | push e pull request | ruff, cfn-lint, 37 testes, treino e simulação refeitos e iguais, imagem no emulador da Lambda |
 | Release | tag `v*` | testa de novo e publica o modelo, os templates e a imagem |
 | Deploy | manual, nunca executado | OIDC sem chave guardada; testa a versão nova antes de trocar o alias |
 | Dependabot | todo mês | pull request de dependências, testado pelo CI |
@@ -108,7 +108,7 @@ Project 14's lead scoring model turned into a Lambda API for NovaTech, a fiction
 
 **Solution.** The model is plain JSON (no pickle, no scikit-learn in the image), inputs are strictly validated, unknown categories score with a warning, predictions are stored without lead ids, and a new version is tested before the alias moves. The protocol was committed before the code.
 
-**Result.** The JSON matches scikit-learn on 8,000 leads (under 1e-9 at export) and all 697 scores, bands and reasons published in project 14. The gate blocked the four bad models agreed in advance. For drift, the usual PSI > 0.2 rule fires on **84.4%** of unchanged 50-lead windows; thresholds calibrated to window size keep false alarms at 0.2% (50 leads) and 1.6% (200 leads), and at 200 leads catch the four strong shifts in 99.6% to 100% of windows. The monitor cannot see conversion halving, as predicted, since inputs do not change; and with 50 leads it misses a zeroed demo flag. No alarms in the 11 real months of 2026, with no ground truth. Nine deliberate mutations were all caught.
+**Result.** The JSON matches scikit-learn on 8,000 leads (under 1e-9 at export) and all 697 scores, bands and reasons published in project 14. The gate blocked the four bad models agreed in advance. For drift, the usual PSI > 0.2 rule fires on **84.4%** of unchanged 50-lead windows; thresholds calibrated to window size keep false alarms at 0.2% (50 leads) and 1.6% (200 leads), and at 200 leads catch the four strong shifts in 99.6% to 100% of windows. The monitor cannot see conversion halving, as predicted, since inputs do not change; and with 50 leads it misses a zeroed demo flag. No alarms in the 11 real months of 2026, with no ground truth. Of nine deliberate mutations, eight were caught at first; the ninth exposed an untested gate rule, which now has its own test.
 
 ## Licença · License
 

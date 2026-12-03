@@ -72,6 +72,12 @@ def test_portao_barra(nome, candidato):
     assert not treinar.portao(candidato, D.treino())["passa"]
 
 
+def test_portao_barra_so_pelo_vies():
+    # mesma ordem, AUC idêntica: só a regra da taxa pode barrar ("dobrado" cai também pela AUC, porque o teto em 1 cria empates)
+    r = treinar.portao(_treinado(saida=lambda p: p * 0.5), D.treino())
+    assert r["diferenca"] == 0 and not r["passa"]
+
+
 def test_portao_deixa_passar_o_atual():
     assert treinar.portao(treinar.atual, D.treino())["passa"]
 
