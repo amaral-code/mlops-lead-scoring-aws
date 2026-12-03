@@ -1,0 +1,1 @@
+{"version": "2.0", "routeKey": "$default", "rawPath": "/saude", "rawQueryString": "", "headers": {}, "requestContext": {"http": {"method": "GET", "path": "/saude", "sourceIp": "127.0.0.1", "protocol": "HTTP/1.1"}}, "isBase64Encoded": false}

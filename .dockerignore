@@ -1,0 +1,4 @@
+*
+!requirements.txt
+!servico/*.py
+!modelo/modelo.json
