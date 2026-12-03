@@ -1,0 +1,38 @@
+name: Deploy
+
+# Manual e nunca executado: precisa da conta AWS, dos templates implantados e do ambiente "producao" com aprovação.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency: producao
+
+jobs:
+  deploy:
+    if: vars.AWS_PAPEL != ''
+    runs-on: ubuntu-latest
+    environment: producao
+    steps:
+      - uses: actions/checkout@v7
+      - uses: aws-actions/configure-aws-credentials@v5
+        with:
+          role-to-assume: ${{ vars.AWS_PAPEL }}
+          aws-region: ${{ vars.AWS_REGIAO }}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - name: Enviar, testar a versão nova e só então trocar o alias
+        env:
+          IMAGEM: ${{ steps.ecr.outputs.registry }}/novatech-score:${{ github.sha }}
+        run: |
+          docker build -q -t "$IMAGEM" . && docker push -q "$IMAGEM"
+          aws lambda update-function-code --function-name novatech-score --image-uri "$IMAGEM" > /dev/null
+          aws lambda wait function-updated --function-name novatech-score
+          versao=$(aws lambda publish-version --function-name novatech-score --query Version --output text)
+          aws lambda wait function-active-v2 --function-name "novatech-score:$versao"
+          aws lambda invoke --function-name "novatech-score:$versao" --cli-binary-format raw-in-base64-out --payload file://tests/saude.json saida.json > /dev/null
+          grep -q '"statusCode": 200' saida.json
+          aws lambda update-alias --function-name novatech-score --name producao --function-version "$versao" > /dev/null
+          aws lambda update-function-code --function-name novatech-score-drift --image-uri "$IMAGEM" > /dev/null
