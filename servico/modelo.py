@@ -1,6 +1,7 @@
 """O modelo em JSON, lido sem scikit-learn. Mesma conta do projeto 14."""
 import json
 import math
+from bisect import bisect_right
 from pathlib import Path
 
 ARQUIVO = Path(__file__).parents[1] / "modelo/modelo.json"
@@ -59,6 +60,18 @@ def avisos(m: dict, lead: dict) -> list[str]:
     return s + [f"{NOME[e]} acima do que o modelo já viu" for e in m["numericas"] if lead[e] > m["limites"][e]]
 
 
+def chance_hoje(m: dict, p: float, dias: int) -> float:
+    """Chance de converter de um lead aberto há `dias` sem converter: Bayes sobre a chance de entrada, como no projeto 14
+    v1.1.0. Quem converte converte cedo (mediana de 17 dias): aos 60 dias sobra 1,6% da chance de entrada."""
+    s = 1 - bisect_right(m["dias_ate_converter"], dias) / len(m["dias_ate_converter"])
+    return p * s / (1 - p + p * s)
+
+
 def pontuar(m: dict, lead: dict) -> dict:
-    p = chance(m, lead)
-    return {"score": round(p * 100), "chance": round(p, 6), "faixa": faixa(m, p), "motivos": motivos(m, lead), "avisos": avisos(m, lead)}
+    """Sem `dias_em_aberto`, a chance é a da entrada do lead; com ele, a de hoje."""
+    p0 = chance(m, lead)
+    dias = lead.get("dias_em_aberto")
+    p = p0 if dias is None else chance_hoje(m, p0, dias)
+    mot = ([f"- aberto há {dias} dias"] if dias is not None and dias > 30 else []) + motivos(m, lead)
+    return {"score": round(p * 100), "chance": round(p, 6), "chance_na_entrada": round(p0, 6), "faixa": faixa(m, p),
+            "motivos": mot, "avisos": avisos(m, lead)}

@@ -33,6 +33,8 @@ class Lead(BaseModel):
     email_opens: Contagem
     attended_webinar: SimNao
     requested_demo: SimNao
+    # opcional: há quantos dias o lead está aberto sem converter; sem ele, a chance é a da entrada
+    dias_em_aberto: Annotated[int, Field(ge=0, le=3650, strict=True)] | None = None
 
 
 class Pedido(BaseModel):
@@ -74,7 +76,9 @@ def saude():
 @app.post("/score")
 def score(p: Pedido):
     saida = [modelo.pontuar(MODELO, x.model_dump()) for x in p.leads]
-    registrar([{**x.model_dump(), "chance": s["chance"], "versao": MODELO["versao"]} for x, s in zip(p.leads, saida, strict=True)])
+    # o drift compara entradas e a chance de entrada com o treino; a idade não entra no registro
+    registrar([{**x.model_dump(exclude={"dias_em_aberto"}), "chance": s["chance_na_entrada"], "versao": MODELO["versao"]}
+               for x, s in zip(p.leads, saida, strict=True)])
     return {"versao": MODELO["versao"], "resultados": saida}
 
 

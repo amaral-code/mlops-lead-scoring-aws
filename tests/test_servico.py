@@ -199,7 +199,6 @@ def test_handler_do_drift(balde, capsys):
     assert r["resultado"] == "alarme" and r["leads"] == 200 and r["variaveis"]["requested_demo"]["alarme"]
 
 
-@pytest.mark.xfail(strict=True, reason="achado: a API dá a chance de entrada; o projeto 14 v1.1.0 desconta a idade do lead")
 def test_697_leads_iguais_ao_projeto_14_v1_1_com_a_idade():
     d = D.leads()
     d = d[d["status"].isin(["novo", "em_qualificacao"])]
@@ -212,3 +211,17 @@ def test_697_leads_iguais_ao_projeto_14_v1_1_com_a_idade():
     for x in linhas:
         o = obtido[x["ID_NovaTech__c"]]
         assert (o["score"], o["faixa"], "; ".join(o["motivos"])) == (int(x["Score_do_Lead__c"]), x["Faixa_do_Score__c"], x["Motivos_do_Score__c"])
+
+
+@pytest.mark.parametrize("dias", [-1, "10", 1.5, 3651, True])
+def test_recusa_idade_invalida(dias):
+    assert cliente.post("/score", json={"leads": [LEAD | {"dias_em_aberto": dias}]}).status_code == 422
+
+
+def test_idade_baixa_a_chance_e_o_registro_guarda_a_de_entrada(balde):
+    r = cliente.post("/score", json={"leads": [LEAD, LEAD | {"dias_em_aberto": 60}]}).json()["resultados"]
+    assert r[0]["chance"] == r[0]["chance_na_entrada"] == r[1]["chance_na_entrada"] > r[1]["chance"]
+    assert r[1]["motivos"][0] == "- aberto há 60 dias" and r[0]["motivos"] == r[1]["motivos"][1:]
+    o = balde.list_objects_v2(Bucket="balde")["Contents"]
+    linhas = [json.loads(x) for x in balde.get_object(Bucket="balde", Key=o[0]["Key"])["Body"].read().decode().splitlines()]
+    assert [x["chance"] for x in linhas] == [r[0]["chance_na_entrada"]] * 2 and "dias_em_aberto" not in linhas[1]

@@ -50,6 +50,8 @@ def exportar(pipe: Pipeline, d) -> dict:
     m["base"] = float(log.decision_function(x).mean())
     p = pipe.predict_proba(d[D.ENTRADAS])[:, 1]
     m["cortes"] = {"quente": float(np.quantile(p, 1 - QUENTE)), "morno": float(np.quantile(p, 1 - MORNO))}
+    # dias até converter de quem converteu em 90 dias: a API desconta a chance de quem está aberto há tempo (como o 14 v1.1.0)
+    m["dias_ate_converter"] = sorted(int(x) for x in (d["converted_date"] - d["created_date"]).dt.days[d["rotulo"] == 1])
     m["treino"] = {"leads": len(d), "ate": str(d["created_date"].max().date()), "C": log.C, "taxa": float(d["rotulo"].mean())}
     m["referencia"] = referencia(d, p)
     m["versao"] = hashlib.sha256(json.dumps(m, sort_keys=True).encode()).hexdigest()[:12]
