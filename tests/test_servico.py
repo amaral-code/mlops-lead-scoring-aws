@@ -197,3 +197,18 @@ def test_handler_do_drift(balde, capsys):
     balde.put_object(Bucket="balde", Key=f"predicoes/data={dia}/x.jsonl", Body="".join(json.dumps({**x, "versao": M["versao"]}) + "\n" for x in leads))
     r = drift.handler({}, None)
     assert r["resultado"] == "alarme" and r["leads"] == 200 and r["variaveis"]["requested_demo"]["alarme"]
+
+
+@pytest.mark.xfail(strict=True, reason="achado: a API dá a chance de entrada; o projeto 14 v1.1.0 desconta a idade do lead")
+def test_697_leads_iguais_ao_projeto_14_v1_1_com_a_idade():
+    d = D.leads()
+    d = d[d["status"].isin(["novo", "em_qualificacao"])]
+    idade = (D.FIM - d["created_date"]).dt.days
+    obtido = {i: modelo.pontuar(M, {**x, "dias_em_aberto": int(a)})
+              for i, x, a in zip(d["lead_id"], treinar.registros(d), idade, strict=True)}
+    with open(Path(__file__).parent / "score_do_projeto_14_v1_1.csv", encoding="utf-8") as f:
+        linhas = list(csv.DictReader(f))
+    assert len(linhas) == 697
+    for x in linhas:
+        o = obtido[x["ID_NovaTech__c"]]
+        assert (o["score"], o["faixa"], "; ".join(o["motivos"])) == (int(x["Score_do_Lead__c"]), x["Faixa_do_Score__c"], x["Motivos_do_Score__c"])

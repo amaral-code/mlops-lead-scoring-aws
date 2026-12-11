@@ -1,0 +1,698 @@
+ID_NovaTech__c,Score_do_Lead__c,Faixa_do_Score__c,Motivos_do_Score__c
+LEA-007973,63,Quente,+ pediu demo; + canal indicação; + cargo gerente
+LEA-007999,63,Quente,+ pediu demo; + cargo c-level; + participou de webinar
+LEA-007971,55,Quente,+ pediu demo; - porte 1-10; + cargo diretor
+LEA-007975,49,Quente,+ pediu demo; + porte 201-1000; + participou de webinar
+LEA-007870,48,Quente,+ pediu demo; + cargo diretor; + porte 1000+
+LEA-007923,47,Quente,+ canal indicação; + porte 201-1000; + setor Tecnologia
+LEA-007838,46,Quente,+ pediu demo; + participou de webinar; + porte 51-200
+LEA-007888,43,Quente,+ pediu demo; + canal indicação; - porte 1-10
+LEA-007781,42,Quente,+ pediu demo; + setor Serviços Financeiros; + porte 51-200
+LEA-007799,37,Quente,+ pediu demo; + porte 201-1000; + setor Tecnologia
+LEA-007990,36,Quente,+ setor Serviços Financeiros; + participou de webinar; + porte 51-200
+LEA-007871,36,Quente,+ 18 visitas ao site; + cargo diretor; + porte 1000+
+LEA-007859,36,Quente,+ pediu demo; + porte 51-200; + cargo gerente
+LEA-007840,35,Quente,+ pediu demo; + setor Tecnologia; - cargo analista
+LEA-007928,35,Quente,+ canal indicação; + setor Tecnologia; + porte 51-200
+LEA-007816,35,Quente,+ pediu demo; + porte 201-1000; + cargo gerente
+LEA-007952,33,Quente,+ pediu demo; + porte 51-200; - canal e-mail
+LEA-007847,33,Quente,+ pediu demo; + cargo diretor; + porte 51-200
+LEA-007883,32,Quente,+ canal indicação; + porte 1000+; - cargo analista
+LEA-007921,32,Quente,+ pediu demo; - porte 1-10; + setor Tecnologia
+LEA-007936,31,Morno,+ cargo diretor; + setor Tecnologia; - não pediu demo
+LEA-007966,31,Morno,+ porte 1000+; - cargo analista; + setor Serviços Financeiros
+LEA-007941,29,Morno,+ canal indicação; + porte 201-1000; - cargo analista
+LEA-007803,28,Morno,+ canal indicação; + cargo c-level; + setor Tecnologia
+LEA-007822,28,Morno,+ canal indicação; + setor Serviços Financeiros; + participou de webinar
+LEA-007831,27,Morno,+ porte 1000+; + setor Serviços Financeiros; + cargo gerente
+LEA-007745,27,Morno,+ canal indicação; + porte 1000+; + setor Serviços Financeiros
+LEA-007947,27,Morno,+ cargo diretor; + setor Serviços Financeiros; + porte 51-200
+LEA-007862,27,Morno,+ pediu demo; + 16 visitas ao site; + porte 1000+
+LEA-007911,27,Morno,+ pediu demo; - cargo analista; + canal orgânico
+LEA-007909,26,Morno,+ setor Tecnologia; + porte 51-200; + 9 visitas ao site
+LEA-007972,26,Morno,+ setor Tecnologia; + porte 1000+; - 1 visitas ao site
+LEA-007864,23,Morno,+ canal indicação; + setor Tecnologia; + cargo gerente
+LEA-007795,22,Morno,+ cargo diretor; + setor Tecnologia; + participou de webinar
+LEA-007951,22,Morno,+ pediu demo; - porte 1-10; - cargo analista
+LEA-007997,20,Morno,+ canal indicação; - cargo analista; + porte 51-200
+LEA-007908,20,Morno,+ pediu demo; + setor Tecnologia; - cargo analista
+LEA-007901,20,Morno,+ cargo diretor; + porte 1000+; - não pediu demo
+LEA-007949,20,Morno,+ setor Tecnologia; + porte 51-200; - canal Google Ads
+LEA-007855,20,Morno,+ cargo c-level; + porte 51-200; + 9 visitas ao site
+LEA-007988,20,Morno,+ setor Serviços Financeiros; + cargo gerente; - 1 visitas ao site
+LEA-007943,19,Morno,+ porte 201-1000; - não pediu demo; - setor Agronegócio
+LEA-007878,19,Morno,+ participou de webinar; + 10 visitas ao site; + 8 e-mails abertos
+LEA-007918,19,Morno,+ setor Tecnologia; + porte 51-200; + cargo gerente
+LEA-007890,18,Morno,+ canal indicação; - cargo analista; + participou de webinar
+LEA-007977,18,Morno,+ cargo c-level; - não pediu demo; + canal evento
+LEA-007913,18,Morno,+ participou de webinar; + porte 51-200; - setor Educação
+LEA-007925,18,Morno,+ porte 201-1000; - setor Indústria; + canal orgânico
+LEA-007945,18,Morno,+ porte 1000+; - não pediu demo; - setor Varejo
+LEA-007794,18,Morno,+ canal indicação; + 14 visitas ao site; + cargo gerente
+LEA-007963,18,Morno,+ setor Serviços Financeiros; + canal orgânico; - não pediu demo
+LEA-007865,18,Morno,+ canal indicação; - porte 1-10; + setor Tecnologia
+LEA-007970,18,Morno,+ porte 201-1000; - não pediu demo; - setor Agronegócio
+LEA-007907,18,Morno,+ participou de webinar; + porte 51-200; + cargo gerente
+LEA-007955,17,Morno,+ cargo diretor; + porte 51-200; - canal Google Ads
+LEA-007873,17,Morno,+ porte 201-1000; - não pediu demo; + 7 e-mails abertos
+LEA-007960,17,Morno,- porte 1-10; + setor Tecnologia; + cargo gerente
+LEA-007985,17,Morno,- cargo analista; + setor Serviços Financeiros; + porte 51-200
+LEA-007886,17,Morno,+ porte 201-1000; + canal orgânico; - não pediu demo
+LEA-007897,17,Morno,+ porte 201-1000; + cargo gerente; - canal Google Ads
+LEA-007899,16,Morno,+ pediu demo; - porte 1-10; + cargo gerente
+LEA-007896,16,Morno,+ porte 201-1000; - não pediu demo; + 7 visitas ao site
+LEA-007953,16,Frio,+ porte 1000+; + cargo gerente; - canal Google Ads
+LEA-007779,16,Frio,+ porte 201-1000; + setor Serviços Financeiros; + canal orgânico
+LEA-007843,16,Frio,+ setor Tecnologia; + porte 1000+; - canal Google Ads
+LEA-007808,16,Frio,+ canal indicação; + porte 201-1000; - não pediu demo
+LEA-007987,16,Frio,- cargo analista; + porte 51-200; - não pediu demo
+LEA-007884,16,Frio,+ cargo c-level; + porte 51-200; - canal Google Ads
+LEA-007734,16,Frio,+ canal indicação; + cargo diretor; + porte 201-1000
+LEA-007981,16,Frio,- cargo analista; + setor Serviços Financeiros; + porte 51-200
+LEA-007851,15,Frio,+ porte 51-200; + cargo gerente; + canal orgânico
+LEA-007986,15,Frio,- porte 1-10; + cargo diretor; + canal orgânico
+LEA-007996,15,Frio,+ porte 51-200; - canal Google Ads; - não pediu demo
+LEA-007965,15,Frio,+ porte 201-1000; + cargo c-level; - canal e-mail
+LEA-007982,15,Frio,- porte 1-10; + 12 visitas ao site; + participou de webinar
+LEA-007976,15,Frio,+ setor Serviços Financeiros; + cargo gerente; - canal Google Ads
+LEA-007809,15,Frio,+ pediu demo; - cargo analista; + porte 51-200
+LEA-007788,15,Frio,+ canal indicação; + cargo c-level; - não pediu demo
+LEA-007854,15,Frio,+ porte 1000+; + participou de webinar; + cargo gerente
+LEA-007801,15,Frio,+ cargo diretor; + setor Serviços Financeiros; + participou de webinar
+LEA-007993,14,Frio,+ porte 201-1000; - canal e-mail; - não pediu demo
+LEA-007991,14,Frio,+ cargo c-level; - canal Google Ads; - não pediu demo
+LEA-007937,14,Frio,+ cargo gerente; + canal orgânico; - não pediu demo
+LEA-007786,14,Frio,+ canal indicação; + porte 51-200; + cargo gerente
+LEA-007924,14,Frio,+ cargo diretor; + porte 51-200; - canal e-mail
+LEA-007954,14,Frio,+ canal indicação; - cargo analista; - setor Educação
+LEA-007860,14,Frio,+ cargo diretor; + porte 51-200; - canal e-mail
+LEA-007895,14,Frio,- cargo analista; + participou de webinar; + 11 visitas ao site
+LEA-007740,13,Frio,+ pediu demo; + porte 201-1000; - cargo analista
+LEA-007815,13,Frio,+ porte 201-1000; + 10 visitas ao site; + cargo gerente
+LEA-007939,13,Frio,- cargo analista; + porte 51-200; + canal orgânico
+LEA-007893,13,Frio,+ cargo gerente; - não pediu demo; - porte 11-50
+LEA-007905,13,Frio,+ cargo c-level; - não pediu demo; - setor Agronegócio
+LEA-007950,13,Frio,+ cargo gerente; - 0 visitas ao site; + canal orgânico
+LEA-007994,13,Frio,+ 13 visitas ao site; - cargo analista; + porte 51-200
+LEA-007880,13,Frio,+ porte 51-200; - não pediu demo; + canal evento
+LEA-007946,13,Frio,+ participou de webinar; - canal Google Ads; - setor Educação
+LEA-007904,13,Frio,+ setor Serviços Financeiros; - não pediu demo; - porte 11-50
+LEA-007739,13,Frio,+ cargo diretor; + porte 201-1000; + setor Serviços Financeiros
+LEA-007755,13,Frio,+ pediu demo; - cargo analista; + canal evento
+LEA-007959,12,Frio,- cargo analista; + participou de webinar; + 11 visitas ao site
+LEA-007844,12,Frio,+ canal indicação; - não pediu demo; - porte 11-50
+LEA-007894,12,Frio,+ porte 1000+; - setor Educação; - não pediu demo
+LEA-007805,12,Frio,+ porte 201-1000; - cargo analista; + setor Serviços Financeiros
+LEA-007935,12,Frio,- porte 1-10; + participou de webinar; + cargo gerente
+LEA-007974,12,Frio,- canal e-mail; + cargo gerente; - não pediu demo
+LEA-008000,12,Frio,- cargo analista; + participou de webinar; - não pediu demo
+LEA-007857,12,Frio,+ cargo c-level; + porte 1000+; - canal Google Ads
+LEA-007872,12,Frio,+ setor Tecnologia; - cargo analista; + porte 51-200
+LEA-007846,12,Frio,+ porte 201-1000; - setor Indústria; + canal orgânico
+LEA-007910,12,Frio,+ cargo c-level; - canal Google Ads; - não pediu demo
+LEA-007646,12,Frio,- aberto há 39 dias; + pediu demo; - porte 1-10; + setor Serviços Financeiros
+LEA-007969,12,Frio,+ porte 201-1000; - setor Indústria; - canal Google Ads
+LEA-007796,12,Frio,+ canal indicação; + cargo gerente; - não pediu demo
+LEA-007751,12,Frio,+ pediu demo; - setor Educação; - porte 11-50
+LEA-007810,11,Frio,+ pediu demo; - cargo analista; - setor Indústria
+LEA-007892,11,Frio,+ canal indicação; - cargo analista; + porte 51-200
+LEA-007958,11,Frio,+ porte 201-1000; - cargo analista; - canal e-mail
+LEA-007839,11,Frio,+ cargo diretor; - setor Indústria; + 9 visitas ao site
+LEA-007858,11,Frio,+ pediu demo; - porte 1-10; - cargo analista
+LEA-007633,11,Frio,- aberto há 41 dias; + pediu demo; + setor Serviços Financeiros; + porte 51-200
+LEA-007980,11,Frio,- cargo analista; + porte 51-200; - não pediu demo
+LEA-007929,11,Frio,+ canal indicação; - cargo analista; - não pediu demo
+LEA-007992,11,Frio,+ canal indicação; - porte 1-10; - cargo analista
+LEA-007983,11,Frio,+ porte 201-1000; - cargo analista; - setor Indústria
+LEA-007961,11,Frio,+ setor Tecnologia; - canal e-mail; - não pediu demo
+LEA-007879,11,Frio,+ porte 51-200; - canal e-mail; + 9 visitas ao site
+LEA-007845,11,Frio,+ cargo diretor; + porte 51-200; - setor Educação
+LEA-007773,11,Frio,+ cargo c-level; + setor Tecnologia; + porte 51-200
+LEA-007917,11,Frio,+ setor Tecnologia; - cargo analista; - não pediu demo
+LEA-007814,10,Frio,+ porte 51-200; - não pediu demo; + 6 e-mails abertos
+LEA-007891,10,Frio,- cargo analista; + setor Serviços Financeiros; + porte 51-200
+LEA-007915,10,Frio,+ cargo gerente; - 1 visitas ao site; - não pediu demo
+LEA-007813,10,Frio,+ canal indicação; - cargo analista; + participou de webinar
+LEA-007711,10,Frio,- aberto há 32 dias; + pediu demo; + porte 51-200; - canal Google Ads
+LEA-007741,10,Frio,+ porte 201-1000; + cargo c-level; + canal orgânico
+LEA-007906,10,Frio,- cargo analista; + porte 51-200; - não pediu demo
+LEA-007848,10,Frio,+ cargo c-level; - 1 visitas ao site; + canal orgânico
+LEA-007900,10,Frio,+ setor Tecnologia; - canal e-mail; - não pediu demo
+LEA-007979,10,Frio,- cargo analista; + porte 51-200; - setor Educação
+LEA-007756,10,Frio,+ pediu demo; - porte 1-10; + 12 visitas ao site
+LEA-007863,9,Frio,+ participou de webinar; - não pediu demo; - porte 11-50
+LEA-007771,9,Frio,+ participou de webinar; + cargo gerente; - não pediu demo
+LEA-007825,9,Frio,- porte 1-10; + setor Serviços Financeiros; + participou de webinar
+LEA-007877,9,Frio,- não pediu demo; - porte 11-50; + canal webinar
+LEA-007912,9,Frio,+ setor Tecnologia; - canal Google Ads; - não pediu demo
+LEA-007829,9,Frio,+ cargo c-level; + porte 51-200; - canal Google Ads
+LEA-007834,9,Frio,+ cargo diretor; - setor Indústria; - não pediu demo
+LEA-007728,9,Frio,+ cargo diretor; + porte 201-1000; - não pediu demo
+LEA-007938,9,Frio,- porte 1-10; - setor Indústria; + canal orgânico
+LEA-007957,9,Frio,- porte 1-10; + cargo diretor; - canal Google Ads
+LEA-007934,8,Frio,+ cargo gerente; - canal Google Ads; - não pediu demo
+LEA-007968,8,Frio,- porte 1-10; + participou de webinar; - canal e-mail
+LEA-007881,8,Frio,+ cargo gerente; - canal Google Ads; - não pediu demo
+LEA-007956,8,Frio,- cargo analista; - não pediu demo; - porte 11-50
+LEA-007769,8,Frio,+ porte 201-1000; + setor Tecnologia; - cargo analista
+LEA-007697,8,Frio,- aberto há 34 dias; + pediu demo; - porte 1-10; + setor Tecnologia
+LEA-007967,8,Frio,- cargo analista; + porte 51-200; - canal Google Ads
+LEA-007737,8,Frio,+ porte 1000+; - cargo analista; + participou de webinar
+LEA-007989,8,Frio,- cargo analista; - não pediu demo; - porte 11-50
+LEA-007765,8,Frio,+ porte 1000+; + participou de webinar; - canal e-mail
+LEA-007876,8,Frio,- não pediu demo; - setor Agronegócio; - porte 11-50
+LEA-007889,8,Frio,- cargo analista; + setor Serviços Financeiros; - canal Google Ads
+LEA-007636,8,Frio,- aberto há 40 dias; + porte 201-1000; + setor Serviços Financeiros; + participou de webinar
+LEA-007995,8,Frio,- cargo analista; + porte 51-200; - canal e-mail
+LEA-007964,7,Frio,- canal Google Ads; - setor Educação; - não pediu demo
+LEA-007654,7,Frio,- aberto há 39 dias; + pediu demo; + porte 201-1000; - cargo analista
+LEA-007933,7,Frio,- porte 1-10; + 13 visitas ao site; - cargo analista
+LEA-007698,7,Frio,- aberto há 33 dias; + canal indicação; + setor Serviços Financeiros; - não pediu demo
+LEA-007948,7,Frio,- cargo analista; - setor Educação; + canal orgânico
+LEA-007926,7,Frio,- porte 1-10; - canal e-mail; + cargo gerente
+LEA-007776,7,Frio,+ cargo c-level; + porte 51-200; - canal e-mail
+LEA-007790,7,Frio,+ setor Tecnologia; - canal Google Ads; - não pediu demo
+LEA-007800,7,Frio,+ porte 51-200; + cargo gerente; - canal Google Ads
+LEA-007932,7,Frio,+ porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007807,7,Frio,- cargo analista; + setor Serviços Financeiros; + canal orgânico
+LEA-007867,7,Frio,+ porte 201-1000; - cargo analista; - 1 visitas ao site
+LEA-007998,7,Frio,- cargo analista; + participou de webinar; - canal e-mail
+LEA-007793,6,Frio,+ porte 51-200; - 1 visitas ao site; - não pediu demo
+LEA-007978,6,Frio,- porte 1-10; - setor Indústria; - não pediu demo
+LEA-007898,6,Frio,- setor Indústria; - não pediu demo; - 2 visitas ao site
+LEA-007842,6,Frio,+ participou de webinar; - setor Educação; - 1 visitas ao site
+LEA-007727,6,Frio,+ porte 1000+; - cargo analista; + participou de webinar
+LEA-007789,6,Frio,- cargo analista; + participou de webinar; + 10 visitas ao site
+LEA-007841,6,Frio,- cargo analista; + porte 51-200; - não pediu demo
+LEA-007868,6,Frio,- não pediu demo; - setor Agronegócio; + canal evento
+LEA-007660,6,Frio,- aberto há 38 dias; + pediu demo; - setor Agronegócio; - porte 11-50
+LEA-007742,6,Frio,+ setor Tecnologia; - cargo analista; + 10 visitas ao site
+LEA-007748,6,Frio,+ cargo c-level; - não pediu demo; - porte 11-50
+LEA-007700,6,Frio,- aberto há 33 dias; + participou de webinar; + porte 51-200; - não pediu demo
+LEA-007725,6,Frio,+ cargo c-level; + porte 51-200; - setor Indústria
+LEA-007916,6,Frio,- cargo analista; - setor Educação; - não pediu demo
+LEA-007828,6,Frio,- cargo analista; + porte 51-200; + canal orgânico
+LEA-007763,6,Frio,- porte 1-10; + setor Tecnologia; - cargo analista
+LEA-007902,6,Frio,+ cargo gerente; - canal Google Ads; - setor Educação
+LEA-007853,6,Frio,- canal Google Ads; + 9 visitas ao site; - não pediu demo
+LEA-007798,6,Frio,- porte 1-10; + cargo gerente; - não pediu demo
+LEA-007944,5,Frio,- porte 1-10; - cargo analista; - não pediu demo
+LEA-007849,5,Frio,+ canal indicação; - porte 1-10; - cargo analista
+LEA-007940,5,Frio,- cargo analista; - setor Educação; - 1 visitas ao site
+LEA-007866,5,Frio,+ porte 201-1000; - cargo analista; - canal e-mail
+LEA-007852,5,Frio,- cargo analista; + porte 51-200; - não pediu demo
+LEA-007664,5,Frio,- aberto há 38 dias; + cargo diretor; + setor Serviços Financeiros; - não pediu demo
+LEA-007749,5,Frio,+ setor Tecnologia; - não pediu demo; - porte 11-50
+LEA-007783,5,Frio,- porte 1-10; + cargo c-level; - canal e-mail
+LEA-007850,5,Frio,+ setor Tecnologia; - cargo analista; - canal Google Ads
+LEA-007720,5,Frio,- aberto há 31 dias; + porte 51-200; + cargo gerente; - não pediu demo
+LEA-007687,5,Frio,- aberto há 35 dias; + canal indicação; + cargo gerente; - não pediu demo
+LEA-007984,5,Frio,- cargo analista; - canal Google Ads; - não pediu demo
+LEA-007613,5,Frio,- aberto há 42 dias; + porte 201-1000; + participou de webinar; + cargo gerente
+LEA-007927,5,Frio,- cargo analista; - canal Google Ads; - não pediu demo
+LEA-007821,5,Frio,+ porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007830,5,Frio,- setor Indústria; - não pediu demo; - porte 11-50
+LEA-007942,4,Frio,- cargo analista; - canal Google Ads; - não pediu demo
+LEA-007785,4,Frio,+ cargo diretor; - setor Indústria; - canal Google Ads
+LEA-007676,4,Frio,- aberto há 35 dias; + pediu demo; + 15 visitas ao site; - porte 1-10
+LEA-007874,4,Frio,- cargo analista; + canal orgânico; - não pediu demo
+LEA-007875,4,Frio,- porte 1-10; + cargo c-level; - canal Google Ads
+LEA-007922,4,Frio,- cargo analista; - canal e-mail; - não pediu demo
+LEA-007777,4,Frio,+ cargo gerente; - setor Educação; + canal orgânico
+LEA-007882,4,Frio,- porte 1-10; + cargo gerente; - canal Google Ads
+LEA-007626,4,Frio,- aberto há 42 dias; + pediu demo; - cargo analista; + participou de webinar
+LEA-007760,4,Frio,- porte 1-10; + cargo diretor; - canal Google Ads
+LEA-007713,4,Frio,- aberto há 32 dias; + porte 51-200; + canal orgânico; - não pediu demo
+LEA-007768,4,Frio,+ canal orgânico; - não pediu demo; - 2 visitas ao site
+LEA-007792,4,Frio,+ setor Tecnologia; - cargo analista; - canal Google Ads
+LEA-007827,4,Frio,- porte 1-10; + cargo diretor; - canal Google Ads
+LEA-007733,4,Frio,+ setor Tecnologia; - 1 visitas ao site; - não pediu demo
+LEA-007817,4,Frio,- porte 1-10; + cargo diretor; - canal Google Ads
+LEA-007920,4,Frio,- cargo analista; - setor Indústria; - não pediu demo
+LEA-007903,4,Frio,- cargo analista; - canal e-mail; - não pediu demo
+LEA-007819,4,Frio,- canal e-mail; - não pediu demo; - porte 11-50
+LEA-007856,4,Frio,- cargo analista; - não pediu demo; - setor Agronegócio
+LEA-007726,4,Frio,- porte 1-10; + cargo diretor; + participou de webinar
+LEA-007730,4,Frio,- cargo analista; + participou de webinar; - não pediu demo
+LEA-007962,4,Frio,- cargo analista; - setor Indústria; - canal Google Ads
+LEA-007752,4,Frio,- porte 1-10; + cargo c-level; + 11 visitas ao site
+LEA-007930,4,Frio,- cargo analista; - canal e-mail; - não pediu demo
+LEA-007575,4,Frio,- aberto há 47 dias; + pediu demo; + porte 1000+; - canal Google Ads
+LEA-007820,4,Frio,- cargo analista; - 1 visitas ao site; + canal orgânico
+LEA-007714,4,Frio,- aberto há 31 dias; + setor Serviços Financeiros; - não pediu demo; - porte 11-50
+LEA-007837,4,Frio,+ porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007722,4,Frio,+ cargo diretor; + participou de webinar; - canal e-mail
+LEA-007679,4,Frio,- aberto há 35 dias; + setor Serviços Financeiros; + porte 51-200; + cargo gerente
+LEA-007724,4,Frio,- porte 1-10; + cargo gerente; + canal orgânico
+LEA-007818,4,Frio,- cargo analista; + porte 51-200; - canal Google Ads
+LEA-007757,4,Frio,- cargo analista; + porte 51-200; - não pediu demo
+LEA-007675,3,Frio,- aberto há 36 dias; + porte 201-1000; - cargo analista; + setor Serviços Financeiros
+LEA-007833,3,Frio,- cargo analista; - setor Educação; - não pediu demo
+LEA-007823,3,Frio,- canal e-mail; - setor Educação; - não pediu demo
+LEA-007716,3,Frio,- aberto há 31 dias; + porte 51-200; + cargo gerente; - canal Google Ads
+LEA-007824,3,Frio,- porte 1-10; - cargo analista; + setor Serviços Financeiros
+LEA-007621,3,Frio,- aberto há 42 dias; + pediu demo; - porte 1-10; + setor Tecnologia
+LEA-007571,3,Frio,- aberto há 48 dias; + pediu demo; - porte 1-10; + cargo diretor
+LEA-007758,3,Frio,- porte 1-10; - cargo analista; + setor Serviços Financeiros
+LEA-007778,3,Frio,- cargo analista; + porte 51-200; - setor Indústria
+LEA-007782,3,Frio,- porte 1-10; + cargo gerente; - setor Educação
+LEA-007806,3,Frio,- porte 1-10; + setor Serviços Financeiros; - canal Google Ads
+LEA-007750,3,Frio,+ cargo diretor; - canal Google Ads; - não pediu demo
+LEA-007746,3,Frio,- cargo analista; + porte 51-200; - 1 visitas ao site
+LEA-007584,3,Frio,- aberto há 47 dias; + pediu demo; - cargo analista; + participou de webinar
+LEA-007494,3,Frio,- aberto há 58 dias; + pediu demo; + porte 1000+; + participou de webinar
+LEA-007826,3,Frio,- porte 1-10; - canal e-mail; + cargo gerente
+LEA-007688,3,Frio,- aberto há 34 dias; + porte 201-1000; + cargo gerente; - setor Indústria
+LEA-007732,3,Frio,+ setor Tecnologia; - cargo analista; + porte 51-200
+LEA-007673,3,Frio,- aberto há 37 dias; + porte 1000+; + setor Serviços Financeiros; - canal Google Ads
+LEA-007682,3,Frio,- aberto há 35 dias; + participou de webinar; + cargo gerente; - setor Educação
+LEA-007668,3,Frio,- aberto há 38 dias; - porte 1-10; + participou de webinar; + cargo gerente
+LEA-007735,3,Frio,+ cargo gerente; - canal Google Ads; - não pediu demo
+LEA-007744,3,Frio,- cargo analista; + porte 51-200; - setor Educação
+LEA-007861,3,Frio,- cargo analista; - canal Google Ads; - não pediu demo
+LEA-007582,3,Frio,- aberto há 47 dias; + canal indicação; + porte 51-200; + cargo gerente
+LEA-007787,3,Frio,- canal Google Ads; - não pediu demo; - setor Agronegócio
+LEA-007592,3,Frio,- aberto há 46 dias; + porte 201-1000; + participou de webinar; + cargo gerente
+LEA-007677,3,Frio,- aberto há 35 dias; + cargo c-level; - setor Educação; - não pediu demo
+LEA-007836,3,Frio,- canal e-mail; - 1 visitas ao site; - não pediu demo
+LEA-007718,3,Frio,- aberto há 31 dias; + cargo gerente; - 1 visitas ao site; - não pediu demo
+LEA-007655,3,Frio,- aberto há 39 dias; + cargo diretor; + porte 51-200; - canal e-mail
+LEA-007729,3,Frio,- porte 1-10; + cargo diretor; - setor Educação
+LEA-007615,3,Frio,- aberto há 42 dias; + porte 51-200; + cargo gerente; - setor Educação
+LEA-007658,3,Frio,- aberto há 38 dias; + cargo diretor; + porte 201-1000; - canal e-mail
+LEA-007529,2,Frio,- aberto há 54 dias; + pediu demo; - cargo analista; + 12 visitas ao site
+LEA-007885,2,Frio,- porte 1-10; - canal Google Ads; - setor Educação
+LEA-007641,2,Frio,- aberto há 40 dias; + cargo diretor; + porte 1000+; - canal Google Ads
+LEA-007780,2,Frio,- porte 1-10; - canal e-mail; + cargo gerente
+LEA-007931,2,Frio,- porte 1-10; - cargo analista; - canal Google Ads
+LEA-007651,2,Frio,- aberto há 39 dias; + setor Tecnologia; + porte 51-200; - canal Google Ads
+LEA-007606,2,Frio,- aberto há 44 dias; + cargo diretor; + porte 201-1000; - setor Indústria
+LEA-007731,2,Frio,- cargo analista; - não pediu demo; + canal evento
+LEA-007704,2,Frio,- aberto há 33 dias; + porte 51-200; - canal Google Ads; - não pediu demo
+LEA-007812,2,Frio,- cargo analista; - setor Indústria; - 0 visitas ao site
+LEA-007717,2,Frio,- aberto há 31 dias; + setor Serviços Financeiros; - canal Google Ads; - não pediu demo
+LEA-007605,2,Frio,- aberto há 45 dias; + canal indicação; + cargo c-level; - setor Educação
+LEA-007475,2,Frio,- aberto há 60 dias; + pediu demo; - porte 1-10; + 13 visitas ao site
+LEA-007612,2,Frio,- aberto há 43 dias; + porte 201-1000; + cargo gerente; - 0 visitas ao site
+LEA-007578,2,Frio,- aberto há 47 dias; + cargo diretor; + porte 201-1000; + setor Serviços Financeiros
+LEA-007446,2,Frio,- aberto há 63 dias; + pediu demo; + setor Tecnologia; + porte 51-200
+LEA-007764,2,Frio,- porte 1-10; - cargo analista; - setor Educação
+LEA-007643,2,Frio,- aberto há 40 dias; - porte 1-10; + setor Tecnologia; + cargo gerente
+LEA-007531,2,Frio,- aberto há 54 dias; + pediu demo; + setor Tecnologia; - cargo analista
+LEA-007589,2,Frio,- aberto há 46 dias; + cargo c-level; + porte 1000+; - setor Indústria
+LEA-007609,2,Frio,- aberto há 43 dias; + pediu demo; - porte 1-10; - canal Google Ads
+LEA-007684,2,Frio,- aberto há 35 dias; - cargo analista; + setor Serviços Financeiros; - não pediu demo
+LEA-007653,2,Frio,- aberto há 39 dias; + cargo gerente; - setor Indústria; + canal orgânico
+LEA-007561,2,Frio,- aberto há 49 dias; + setor Tecnologia; + participou de webinar; + cargo gerente
+LEA-007686,2,Frio,- aberto há 35 dias; - setor Educação; - não pediu demo; - porte 11-50
+LEA-007647,2,Frio,- aberto há 39 dias; - cargo analista; + setor Serviços Financeiros; + canal orgânico
+LEA-007542,2,Frio,- aberto há 53 dias; + canal indicação; + cargo diretor; + porte 51-200
+LEA-007642,2,Frio,- aberto há 40 dias; + porte 201-1000; - canal e-mail; - não pediu demo
+LEA-007691,2,Frio,- aberto há 34 dias; + porte 201-1000; - cargo analista; - canal e-mail
+LEA-007667,2,Frio,- aberto há 38 dias; - porte 1-10; + cargo gerente; - não pediu demo
+LEA-007738,2,Frio,- cargo analista; - canal Google Ads; - não pediu demo
+LEA-007533,2,Frio,- aberto há 54 dias; + canal indicação; + porte 51-200; + cargo gerente
+LEA-007694,2,Frio,- aberto há 34 dias; - canal Google Ads; - não pediu demo; - porte 11-50
+LEA-007721,2,Frio,- canal Google Ads; - não pediu demo; - setor Agronegócio
+LEA-007623,1,Frio,- aberto há 42 dias; + porte 51-200; - canal e-mail; + cargo gerente
+LEA-007753,1,Frio,- cargo analista; - canal Google Ads; - não pediu demo
+LEA-007774,1,Frio,- porte 1-10; - canal e-mail; - não pediu demo
+LEA-007599,1,Frio,- aberto há 45 dias; + porte 51-200; + cargo gerente; - 1 visitas ao site
+LEA-007617,1,Frio,- aberto há 42 dias; + pediu demo; - cargo analista; - setor Indústria
+LEA-007625,1,Frio,- aberto há 42 dias; + porte 51-200; - setor Indústria; - não pediu demo
+LEA-007587,1,Frio,- aberto há 46 dias; + porte 201-1000; + cargo gerente; - 0 visitas ao site
+LEA-007685,1,Frio,- aberto há 35 dias; - porte 1-10; + setor Tecnologia; - cargo analista
+LEA-007666,1,Frio,- aberto há 38 dias; - cargo analista; + porte 51-200; - não pediu demo
+LEA-007593,1,Frio,- aberto há 46 dias; + setor Tecnologia; + cargo gerente; - canal Google Ads
+LEA-007649,1,Frio,- aberto há 39 dias; - cargo analista; + setor Serviços Financeiros; + 11 visitas ao site
+LEA-007712,1,Frio,- aberto há 32 dias; + porte 201-1000; - cargo analista; - canal e-mail
+LEA-007747,1,Frio,- porte 1-10; - canal e-mail; - não pediu demo
+LEA-007754,1,Frio,- cargo analista; - canal Google Ads; - não pediu demo
+LEA-007520,1,Frio,- aberto há 55 dias; + porte 201-1000; + setor Tecnologia; - cargo analista
+LEA-007482,1,Frio,- aberto há 59 dias; + pediu demo; + canal indicação; - porte 1-10
+LEA-007710,1,Frio,- aberto há 32 dias; - cargo analista; - setor Educação; - não pediu demo
+LEA-007628,1,Frio,- aberto há 41 dias; - porte 1-10; + setor Tecnologia; + cargo gerente
+LEA-007563,1,Frio,- aberto há 49 dias; + participou de webinar; + porte 51-200; + cargo gerente
+LEA-007709,1,Frio,- aberto há 32 dias; - porte 1-10; - cargo analista; + participou de webinar
+LEA-007672,1,Frio,- aberto há 38 dias; + porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007652,1,Frio,- aberto há 39 dias; - porte 1-10; + cargo gerente; - não pediu demo
+LEA-007665,1,Frio,- aberto há 38 dias; - cargo analista; + canal orgânico; - não pediu demo
+LEA-007607,1,Frio,- aberto há 43 dias; + porte 51-200; - canal Google Ads; - não pediu demo
+LEA-007442,1,Frio,- aberto há 63 dias; + pediu demo; + porte 1000+; - cargo analista
+LEA-007681,1,Frio,- aberto há 35 dias; - cargo analista; - não pediu demo; - porte 11-50
+LEA-007835,1,Frio,- porte 1-10; - cargo analista; - canal e-mail
+LEA-007719,1,Frio,- aberto há 31 dias; - porte 1-10; - canal Google Ads; - não pediu demo
+LEA-007568,1,Frio,- aberto há 48 dias; + setor Serviços Financeiros; + porte 51-200; - canal Google Ads
+LEA-007580,1,Frio,- aberto há 47 dias; + porte 201-1000; - canal e-mail; + 9 visitas ao site
+LEA-007590,1,Frio,- aberto há 46 dias; + porte 201-1000; - cargo analista; - setor Indústria
+LEA-007618,1,Frio,- aberto há 42 dias; - porte 1-10; + setor Tecnologia; - cargo analista
+LEA-007662,1,Frio,- aberto há 38 dias; - cargo analista; - canal Google Ads; + 9 visitas ao site
+LEA-007595,1,Frio,- aberto há 45 dias; - porte 1-10; + cargo c-level; - não pediu demo
+LEA-007706,1,Frio,- aberto há 32 dias; - cargo analista; - canal e-mail; - não pediu demo
+LEA-007543,1,Frio,- aberto há 53 dias; + porte 201-1000; + cargo c-level; - canal e-mail
+LEA-007547,1,Frio,- aberto há 52 dias; + cargo c-level; + porte 51-200; - não pediu demo
+LEA-007512,1,Frio,- aberto há 55 dias; + porte 201-1000; - cargo analista; + setor Serviços Financeiros
+LEA-007629,1,Frio,- aberto há 41 dias; - canal e-mail; + cargo gerente; - 1 visitas ao site
+LEA-007574,1,Frio,- aberto há 47 dias; + canal indicação; - cargo analista; - não pediu demo
+LEA-007558,1,Frio,- aberto há 50 dias; - cargo analista; + 12 visitas ao site; + participou de webinar
+LEA-007644,1,Frio,- aberto há 40 dias; - porte 1-10; + cargo gerente; - canal Google Ads
+LEA-007723,1,Frio,- porte 1-10; - cargo analista; - canal e-mail
+LEA-007603,1,Frio,- aberto há 45 dias; + canal indicação; - porte 1-10; - não pediu demo
+LEA-007562,1,Frio,- aberto há 49 dias; - cargo analista; + setor Serviços Financeiros; + porte 51-200
+LEA-007639,1,Frio,- aberto há 40 dias; - porte 1-10; - não pediu demo; - 3 visitas ao site
+LEA-007707,1,Frio,- aberto há 32 dias; - porte 1-10; - cargo analista; - não pediu demo
+LEA-007674,1,Frio,- aberto há 36 dias; - porte 1-10; - cargo analista; - não pediu demo
+LEA-007554,1,Frio,- aberto há 52 dias; + porte 51-200; + cargo gerente; - 1 visitas ao site
+LEA-007557,1,Frio,- aberto há 51 dias; + participou de webinar; + porte 51-200; - canal e-mail
+LEA-007695,1,Frio,- aberto há 34 dias; - porte 1-10; - cargo analista; - setor Indústria
+LEA-007689,1,Frio,- aberto há 34 dias; - cargo analista; - 0 visitas ao site; - canal Google Ads
+LEA-007501,1,Frio,- aberto há 56 dias; + participou de webinar; + porte 51-200; + cargo gerente
+LEA-007552,1,Frio,- aberto há 52 dias; + porte 1000+; + canal orgânico; - não pediu demo
+LEA-007579,1,Frio,- aberto há 47 dias; + porte 201-1000; - cargo analista; + setor Serviços Financeiros
+LEA-007600,1,Frio,- aberto há 45 dias; - não pediu demo; - porte 11-50; - não participou de webinar
+LEA-007640,1,Frio,- aberto há 40 dias; - cargo analista; + porte 51-200; - 0 visitas ao site
+LEA-007581,1,Frio,- aberto há 47 dias; + setor Tecnologia; - cargo analista; + porte 51-200
+LEA-007493,1,Frio,- aberto há 58 dias; + pediu demo; - cargo analista; - setor Educação
+LEA-007524,1,Frio,- aberto há 54 dias; + canal indicação; + cargo gerente; - setor Educação
+LEA-007510,1,Frio,- aberto há 55 dias; + cargo diretor; - não pediu demo; - porte 11-50
+LEA-007448,1,Frio,- aberto há 62 dias; + setor Serviços Financeiros; + porte 51-200; + cargo gerente
+LEA-007670,1,Frio,- aberto há 38 dias; - cargo analista; - setor Indústria; - canal Google Ads
+LEA-007597,1,Frio,- aberto há 45 dias; + porte 1000+; - cargo analista; - 1 visitas ao site
+LEA-007519,1,Frio,- aberto há 55 dias; + canal indicação; + porte 201-1000; - cargo analista
+LEA-007516,1,Frio,- aberto há 55 dias; + porte 201-1000; + cargo gerente; - canal Google Ads
+LEA-007514,1,Frio,- aberto há 55 dias; + setor Tecnologia; + cargo gerente; - canal Google Ads
+LEA-007576,1,Frio,- aberto há 47 dias; + porte 201-1000; - cargo analista; - setor Indústria
+LEA-007616,1,Frio,- aberto há 42 dias; - cargo analista; + porte 51-200; - canal Google Ads
+LEA-007596,1,Frio,- aberto há 45 dias; + cargo gerente; - canal Google Ads; - não pediu demo
+LEA-007601,1,Frio,- aberto há 45 dias; + porte 201-1000; - cargo analista; - setor Indústria
+LEA-007614,1,Frio,- aberto há 42 dias; - canal e-mail; + cargo gerente; - 0 visitas ao site
+LEA-007492,1,Frio,- aberto há 58 dias; + canal indicação; + porte 51-200; - setor Indústria
+LEA-007671,1,Frio,- aberto há 38 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007546,1,Frio,- aberto há 52 dias; + 16 visitas ao site; - porte 1-10; + setor Tecnologia
+LEA-007570,1,Frio,- aberto há 48 dias; + canal indicação; - porte 1-10; - setor Educação
+LEA-007690,1,Frio,- aberto há 34 dias; - porte 1-10; - cargo analista; - canal Google Ads
+LEA-007610,1,Frio,- aberto há 43 dias; - cargo analista; - setor Indústria; + canal orgânico
+LEA-007394,1,Frio,- aberto há 68 dias; + pediu demo; + cargo diretor; + porte 51-200
+LEA-007559,1,Frio,- aberto há 50 dias; - porte 1-10; + setor Tecnologia; - cargo analista
+LEA-007611,1,Frio,- aberto há 43 dias; - porte 1-10; - canal e-mail; + cargo gerente
+LEA-007551,0,Frio,- aberto há 52 dias; + porte 1000+; - cargo analista; + setor Serviços Financeiros
+LEA-007622,0,Frio,- aberto há 42 dias; - cargo analista; - setor Educação; - 1 visitas ao site
+LEA-007555,0,Frio,- aberto há 52 dias; - porte 1-10; + setor Serviços Financeiros; + canal orgânico
+LEA-007440,0,Frio,- aberto há 63 dias; + participou de webinar; + porte 51-200; + cargo gerente
+LEA-007638,0,Frio,- aberto há 40 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007632,0,Frio,- aberto há 41 dias; - porte 1-10; + setor Tecnologia; - cargo analista
+LEA-007532,0,Frio,- aberto há 54 dias; - cargo analista; + porte 51-200; + canal orgânico
+LEA-007648,0,Frio,- aberto há 39 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007522,0,Frio,- aberto há 55 dias; - cargo analista; + porte 51-200; - não pediu demo
+LEA-007661,0,Frio,- aberto há 38 dias; - cargo analista; - setor Indústria; - 0 visitas ao site
+LEA-007526,0,Frio,- aberto há 54 dias; + setor Tecnologia; + 13 visitas ao site; - cargo analista
+LEA-007602,0,Frio,- aberto há 45 dias; - cargo analista; - setor Educação; + canal orgânico
+LEA-007468,0,Frio,- aberto há 60 dias; + cargo diretor; + setor Serviços Financeiros; - canal Google Ads
+LEA-007455,0,Frio,- aberto há 62 dias; + participou de webinar; + cargo gerente; - não pediu demo
+LEA-007567,0,Frio,- aberto há 49 dias; - cargo analista; + porte 51-200; - canal e-mail
+LEA-007534,0,Frio,- aberto há 54 dias; - não pediu demo; + canal evento; - porte 11-50
+LEA-007507,0,Frio,- aberto há 56 dias; + cargo gerente; + canal orgânico; - não pediu demo
+LEA-007392,0,Frio,- aberto há 68 dias; + pediu demo; + setor Serviços Financeiros; + cargo gerente
+LEA-007517,0,Frio,- aberto há 55 dias; - porte 1-10; - cargo analista; + setor Serviços Financeiros
+LEA-007451,0,Frio,- aberto há 62 dias; + porte 201-1000; - não pediu demo; + canal evento
+LEA-007560,0,Frio,- aberto há 50 dias; - cargo analista; - não pediu demo; + 6 e-mails abertos
+LEA-007550,0,Frio,- aberto há 52 dias; + setor Tecnologia; - cargo analista; - canal e-mail
+LEA-007500,0,Frio,- aberto há 56 dias; + cargo c-level; - setor Educação; - não pediu demo
+LEA-007566,0,Frio,- aberto há 49 dias; - setor Indústria; - não pediu demo; - porte 11-50
+LEA-007585,0,Frio,- aberto há 46 dias; - cargo analista; - 1 visitas ao site; - não pediu demo
+LEA-007591,0,Frio,- aberto há 46 dias; - cargo analista; + porte 51-200; - canal Google Ads
+LEA-007518,0,Frio,- aberto há 55 dias; + setor Tecnologia; - cargo analista; - canal Google Ads
+LEA-007523,0,Frio,- aberto há 54 dias; + porte 51-200; - canal e-mail; + cargo gerente
+LEA-007511,0,Frio,- aberto há 55 dias; + porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007583,0,Frio,- aberto há 47 dias; - porte 1-10; - não pediu demo; - 3 visitas ao site
+LEA-007505,0,Frio,- aberto há 56 dias; + porte 1000+; - canal e-mail; - não pediu demo
+LEA-007528,0,Frio,- aberto há 54 dias; + cargo gerente; - setor Educação; - não pediu demo
+LEA-007476,0,Frio,- aberto há 60 dias; - porte 1-10; + cargo diretor; + canal orgânico
+LEA-007569,0,Frio,- aberto há 48 dias; - porte 1-10; - canal e-mail; + 10 visitas ao site
+LEA-007608,0,Frio,- aberto há 43 dias; - porte 1-10; - cargo analista; - setor Indústria
+LEA-007484,0,Frio,- aberto há 59 dias; - cargo analista; + setor Serviços Financeiros; + porte 51-200
+LEA-007465,0,Frio,- aberto há 61 dias; + 10 visitas ao site; + canal orgânico; - não pediu demo
+LEA-007439,0,Frio,- aberto há 63 dias; + setor Tecnologia; - não pediu demo; + canal evento
+LEA-007495,0,Frio,- aberto há 58 dias; - cargo analista; + setor Serviços Financeiros; + canal orgânico
+LEA-007418,0,Frio,- aberto há 67 dias; + pediu demo; - cargo analista; + porte 51-200
+LEA-007556,0,Frio,- aberto há 51 dias; - porte 1-10; + participou de webinar; - setor Indústria
+LEA-007359,0,Frio,- aberto há 71 dias; + pediu demo; + 6 e-mails abertos; - porte 11-50
+LEA-007480,0,Frio,- aberto há 60 dias; + cargo gerente; - 1 visitas ao site; + canal orgânico
+LEA-007498,0,Frio,- aberto há 56 dias; + cargo gerente; - setor Indústria; - 0 visitas ao site
+LEA-007470,0,Frio,- aberto há 60 dias; + porte 51-200; - 1 visitas ao site; - não pediu demo
+LEA-007434,0,Frio,- aberto há 65 dias; + cargo c-level; + porte 51-200; - não pediu demo
+LEA-007445,0,Frio,- aberto há 63 dias; + porte 1000+; - canal Google Ads; - não pediu demo
+LEA-007452,0,Frio,- aberto há 62 dias; + porte 201-1000; - canal e-mail; + cargo gerente
+LEA-007572,0,Frio,- aberto há 48 dias; - cargo analista; - canal Google Ads; - setor Educação
+LEA-007447,0,Frio,- aberto há 63 dias; + cargo diretor; + porte 51-200; - setor Indústria
+LEA-007485,0,Frio,- aberto há 59 dias; - não pediu demo; - setor Agronegócio; - porte 11-50
+LEA-007573,0,Frio,- aberto há 48 dias; - porte 1-10; - cargo analista; - 0 visitas ao site
+LEA-007549,0,Frio,- aberto há 52 dias; - cargo analista; - setor Educação; - não pediu demo
+LEA-007473,0,Frio,- aberto há 60 dias; + canal indicação; - cargo analista; - setor Indústria
+LEA-007537,0,Frio,- aberto há 53 dias; - cargo analista; + participou de webinar; - canal Google Ads
+LEA-007474,0,Frio,- aberto há 60 dias; - cargo analista; + setor Serviços Financeiros; + porte 51-200
+LEA-007539,0,Frio,- aberto há 53 dias; - cargo analista; - canal e-mail; - setor Educação
+LEA-007459,0,Frio,- aberto há 61 dias; - cargo analista; + setor Serviços Financeiros; - não pediu demo
+LEA-007521,0,Frio,- aberto há 55 dias; - porte 1-10; + setor Tecnologia; - cargo analista
+LEA-007502,0,Frio,- aberto há 56 dias; - cargo analista; + porte 51-200; - canal Google Ads
+LEA-007503,0,Frio,- aberto há 56 dias; - porte 1-10; - cargo analista; + canal orgânico
+LEA-007481,0,Frio,- aberto há 60 dias; + canal indicação; - porte 1-10; - cargo analista
+LEA-007464,0,Frio,- aberto há 61 dias; + participou de webinar; - canal e-mail; - não pediu demo
+LEA-007311,0,Frio,- aberto há 76 dias; + cargo diretor; + porte 201-1000; + setor Serviços Financeiros
+LEA-007373,0,Frio,- aberto há 70 dias; + porte 201-1000; + participou de webinar; - não pediu demo
+LEA-007450,0,Frio,- aberto há 62 dias; + porte 1000+; - cargo analista; - não pediu demo
+LEA-007565,0,Frio,- aberto há 49 dias; - porte 1-10; - cargo analista; - canal Google Ads
+LEA-007284,0,Frio,- aberto há 79 dias; + canal indicação; + 18 visitas ao site; + porte 51-200
+LEA-007417,0,Frio,- aberto há 67 dias; - cargo analista; + participou de webinar; + porte 51-200
+LEA-007454,0,Frio,- aberto há 62 dias; + porte 1000+; - canal e-mail; - 1 visitas ao site
+LEA-007421,0,Frio,- aberto há 66 dias; + pediu demo; - cargo analista; + 12 visitas ao site
+LEA-007525,0,Frio,- aberto há 54 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007536,0,Frio,- aberto há 53 dias; - cargo analista; - setor Indústria; - 0 visitas ao site
+LEA-007545,0,Frio,- aberto há 53 dias; - porte 1-10; - cargo analista; - não pediu demo
+LEA-007456,0,Frio,- aberto há 62 dias; - porte 1-10; + cargo gerente; - não pediu demo
+LEA-007351,0,Frio,- aberto há 73 dias; + porte 1000+; + cargo gerente; + canal orgânico
+LEA-007361,0,Frio,- aberto há 71 dias; - cargo analista; + setor Serviços Financeiros; + porte 51-200
+LEA-007390,0,Frio,- aberto há 68 dias; + participou de webinar; + cargo gerente; + canal orgânico
+LEA-007443,0,Frio,- aberto há 63 dias; - setor Educação; - não pediu demo; - porte 11-50
+LEA-007538,0,Frio,- aberto há 53 dias; - cargo analista; - setor Indústria; - canal Google Ads
+LEA-007466,0,Frio,- aberto há 60 dias; - porte 1-10; + setor Tecnologia; - canal e-mail
+LEA-007472,0,Frio,- aberto há 60 dias; - porte 1-10; - cargo analista; + participou de webinar
+LEA-007350,0,Frio,- aberto há 73 dias; + canal indicação; + porte 51-200; - setor Educação
+LEA-007541,0,Frio,- aberto há 53 dias; - cargo analista; - setor Indústria; - canal Google Ads
+LEA-007504,0,Frio,- aberto há 56 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007374,0,Frio,- aberto há 70 dias; + porte 201-1000; - cargo analista; + setor Serviços Financeiros
+LEA-007360,0,Frio,- aberto há 71 dias; + setor Tecnologia; + 13 visitas ao site; - cargo analista
+LEA-007406,0,Frio,- aberto há 67 dias; + setor Tecnologia; + cargo gerente; - não pediu demo
+LEA-007548,0,Frio,- aberto há 52 dias; - porte 1-10; - cargo analista; - canal Google Ads
+LEA-007335,0,Frio,- aberto há 74 dias; + 15 visitas ao site; + porte 201-1000; + canal orgânico
+LEA-007382,0,Frio,- aberto há 69 dias; + porte 51-200; + cargo gerente; - setor Educação
+LEA-007461,0,Frio,- aberto há 61 dias; + porte 201-1000; - cargo analista; - canal e-mail
+LEA-007530,0,Frio,- aberto há 54 dias; - porte 1-10; - 0 visitas ao site; - canal Google Ads
+LEA-007411,0,Frio,- aberto há 67 dias; + canal indicação; + porte 201-1000; - cargo analista
+LEA-007544,0,Frio,- aberto há 53 dias; - porte 1-10; - cargo analista; - canal Google Ads
+LEA-007353,0,Frio,- aberto há 73 dias; + porte 201-1000; - não pediu demo; + 6 e-mails abertos
+LEA-007396,0,Frio,- aberto há 68 dias; + porte 51-200; + cargo gerente; - setor Indústria
+LEA-007483,0,Frio,- aberto há 59 dias; - porte 1-10; - cargo analista; - setor Indústria
+LEA-007408,0,Frio,- aberto há 67 dias; + cargo diretor; + porte 51-200; - canal Google Ads
+LEA-007488,0,Frio,- aberto há 59 dias; - porte 1-10; - cargo analista; + 12 visitas ao site
+LEA-007355,0,Frio,- aberto há 73 dias; + cargo diretor; + porte 51-200; - não pediu demo
+LEA-007366,0,Frio,- aberto há 70 dias; + porte 1000+; + setor Serviços Financeiros; - canal Google Ads
+LEA-007490,0,Frio,- aberto há 59 dias; - porte 1-10; - cargo analista; - setor Indústria
+LEA-007497,0,Frio,- aberto há 57 dias; - porte 1-10; - cargo analista; - 1 visitas ao site
+LEA-007389,0,Frio,- aberto há 68 dias; + porte 51-200; - setor Educação; - não pediu demo
+LEA-007378,0,Frio,- aberto há 69 dias; + cargo diretor; + porte 51-200; - setor Indústria
+LEA-007365,0,Frio,- aberto há 70 dias; + cargo diretor; - canal Google Ads; - não pediu demo
+LEA-007338,0,Frio,- aberto há 74 dias; + porte 51-200; + cargo gerente; - setor Educação
+LEA-007388,0,Frio,- aberto há 68 dias; + setor Tecnologia; + porte 1000+; - cargo analista
+LEA-007363,0,Frio,- aberto há 70 dias; + participou de webinar; + cargo gerente; - canal Google Ads
+LEA-007415,0,Frio,- aberto há 67 dias; + participou de webinar; - setor Indústria; + canal orgânico
+LEA-007320,0,Frio,- aberto há 75 dias; + canal indicação; + porte 51-200; - 1 visitas ao site
+LEA-007400,0,Frio,- aberto há 68 dias; + cargo diretor; - canal e-mail; - não pediu demo
+LEA-007322,0,Frio,- aberto há 75 dias; - porte 1-10; + cargo diretor; + participou de webinar
+LEA-007419,0,Frio,- aberto há 66 dias; - porte 1-10; + setor Tecnologia; + 12 visitas ao site
+LEA-007416,0,Frio,- aberto há 67 dias; + canal indicação; - porte 1-10; + setor Tecnologia
+LEA-007307,0,Frio,- aberto há 76 dias; + porte 201-1000; + cargo c-level; + setor Serviços Financeiros
+LEA-007413,0,Frio,- aberto há 67 dias; + setor Tecnologia; - canal Google Ads; - não pediu demo
+LEA-007428,0,Frio,- aberto há 66 dias; - cargo analista; + participou de webinar; + 9 visitas ao site
+LEA-007367,0,Frio,- aberto há 70 dias; + porte 51-200; - canal e-mail; + cargo gerente
+LEA-007343,0,Frio,- aberto há 74 dias; + setor Tecnologia; - cargo analista; + porte 51-200
+LEA-007491,0,Frio,- aberto há 58 dias; - porte 1-10; - cargo analista; - setor Indústria
+LEA-007344,0,Frio,- aberto há 74 dias; + porte 201-1000; - cargo analista; + setor Serviços Financeiros
+LEA-007304,0,Frio,- aberto há 76 dias; + canal indicação; - cargo analista; + porte 51-200
+LEA-007412,0,Frio,- aberto há 67 dias; + cargo c-level; - canal e-mail; - setor Educação
+LEA-007329,0,Frio,- aberto há 74 dias; + cargo c-level; + porte 51-200; - 1 visitas ao site
+LEA-007479,0,Frio,- aberto há 60 dias; - porte 1-10; - cargo analista; - canal e-mail
+LEA-007385,0,Frio,- aberto há 69 dias; + porte 201-1000; - canal Google Ads; - 1 visitas ao site
+LEA-007368,0,Frio,- aberto há 70 dias; - porte 1-10; + participou de webinar; - setor Indústria
+LEA-007292,0,Frio,- aberto há 77 dias; + setor Serviços Financeiros; + 10 visitas ao site; + cargo gerente
+LEA-007348,0,Frio,- aberto há 73 dias; - cargo analista; + porte 51-200; - não pediu demo
+LEA-007323,0,Frio,- aberto há 75 dias; + cargo diretor; + setor Tecnologia; - canal e-mail
+LEA-007372,0,Frio,- aberto há 70 dias; + setor Serviços Financeiros; - canal Google Ads; - não pediu demo
+LEA-007471,0,Frio,- aberto há 60 dias; - porte 1-10; - cargo analista; - canal Google Ads
+LEA-007312,0,Frio,- aberto há 76 dias; + canal indicação; + setor Tecnologia; - cargo analista
+LEA-007376,0,Frio,- aberto há 69 dias; - porte 1-10; + setor Tecnologia; + cargo gerente
+LEA-007314,0,Frio,- aberto há 76 dias; - cargo analista; + participou de webinar; + porte 51-200
+LEA-007315,0,Frio,- aberto há 75 dias; + canal indicação; + 17 visitas ao site; - porte 1-10
+LEA-007463,0,Frio,- aberto há 61 dias; - porte 1-10; - cargo analista; - canal e-mail
+LEA-007326,0,Frio,- aberto há 75 dias; - cargo analista; + setor Serviços Financeiros; + 11 visitas ao site
+LEA-007380,0,Frio,- aberto há 69 dias; - porte 1-10; + cargo diretor; - canal e-mail
+LEA-007313,0,Frio,- aberto há 76 dias; + porte 51-200; - setor Educação; - não pediu demo
+LEA-007432,0,Frio,- aberto há 66 dias; - cargo analista; + porte 51-200; - 1 visitas ao site
+LEA-007449,0,Frio,- aberto há 62 dias; - porte 1-10; - cargo analista; - canal e-mail
+LEA-007310,0,Frio,- aberto há 76 dias; - porte 1-10; + cargo c-level; + canal orgânico
+LEA-007433,0,Frio,- aberto há 66 dias; + porte 201-1000; - cargo analista; - 0 visitas ao site
+LEA-007356,0,Frio,- aberto há 73 dias; + cargo gerente; - setor Indústria; - não pediu demo
+LEA-007357,0,Frio,- aberto há 72 dias; + cargo diretor; - canal Google Ads; - não pediu demo
+LEA-007328,0,Frio,- aberto há 74 dias; + porte 201-1000; - canal e-mail; + cargo gerente
+LEA-007427,0,Frio,- aberto há 66 dias; - porte 1-10; + cargo gerente; - não pediu demo
+LEA-007444,0,Frio,- aberto há 63 dias; - porte 1-10; - cargo analista; - canal e-mail
+LEA-007371,0,Frio,- aberto há 70 dias; - porte 1-10; + setor Tecnologia; - cargo analista
+LEA-007349,0,Frio,- aberto há 73 dias; + cargo gerente; - setor Indústria; - não pediu demo
+LEA-007425,0,Frio,- aberto há 66 dias; - cargo analista; + participou de webinar; - canal e-mail
+LEA-007407,0,Frio,- aberto há 67 dias; - cargo analista; - não pediu demo; - setor Agronegócio
+LEA-007424,0,Frio,- aberto há 66 dias; - porte 1-10; + cargo diretor; - canal Google Ads
+LEA-007309,0,Frio,- aberto há 76 dias; - porte 1-10; + participou de webinar; + cargo gerente
+LEA-007423,0,Frio,- aberto há 66 dias; - cargo analista; + porte 51-200; - canal e-mail
+LEA-007300,0,Frio,- aberto há 77 dias; + cargo c-level; + porte 1000+; - não pediu demo
+LEA-007287,0,Frio,- aberto há 78 dias; + setor Serviços Financeiros; + porte 51-200; + canal orgânico
+LEA-007409,0,Frio,- aberto há 67 dias; - cargo analista; + porte 51-200; - canal Google Ads
+LEA-007352,0,Frio,- aberto há 73 dias; + cargo diretor; - canal e-mail; - 0 visitas ao site
+LEA-007297,0,Frio,- aberto há 77 dias; + porte 201-1000; + cargo c-level; - setor Indústria
+LEA-007316,0,Frio,- aberto há 75 dias; + porte 201-1000; - canal e-mail; - não pediu demo
+LEA-007414,0,Frio,- aberto há 67 dias; - porte 1-10; + cargo gerente; - canal Google Ads
+LEA-007398,0,Frio,- aberto há 68 dias; - cargo analista; - setor Educação; - não pediu demo
+LEA-007299,0,Frio,- aberto há 77 dias; + porte 201-1000; + canal orgânico; - não pediu demo
+LEA-007318,0,Frio,- aberto há 75 dias; + cargo diretor; - canal e-mail; - setor Educação
+LEA-007386,0,Frio,- aberto há 69 dias; - setor Indústria; - canal Google Ads; - não pediu demo
+LEA-007341,0,Frio,- aberto há 74 dias; + cargo c-level; - canal Google Ads; - não pediu demo
+LEA-007364,0,Frio,- aberto há 70 dias; - porte 1-10; - cargo analista; + participou de webinar
+LEA-007384,0,Frio,- aberto há 69 dias; - cargo analista; - setor Indústria; - não pediu demo
+LEA-007333,0,Frio,- aberto há 74 dias; - porte 1-10; + setor Serviços Financeiros; + cargo gerente
+LEA-007289,0,Frio,- aberto há 77 dias; + pediu demo; - porte 1-10; - cargo analista
+LEA-007324,0,Frio,- aberto há 75 dias; - porte 1-10; + cargo gerente; - não pediu demo
+LEA-007336,0,Frio,- aberto há 74 dias; - cargo analista; + porte 51-200; - não pediu demo
+LEA-007429,0,Frio,- aberto há 66 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007369,0,Frio,- aberto há 70 dias; - cargo analista; + porte 51-200; - 0 visitas ao site
+LEA-007347,0,Frio,- aberto há 73 dias; - canal Google Ads; - 1 visitas ao site; - não pediu demo
+LEA-007345,0,Frio,- aberto há 74 dias; + porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007321,0,Frio,- aberto há 75 dias; - porte 1-10; + cargo gerente; - canal Google Ads
+LEA-007431,0,Frio,- aberto há 66 dias; - porte 1-10; - cargo analista; - não pediu demo
+LEA-007298,0,Frio,- aberto há 77 dias; - cargo analista; + participou de webinar; + porte 51-200
+LEA-007306,0,Frio,- aberto há 76 dias; - canal Google Ads; - não pediu demo; + 8 visitas ao site
+LEA-007295,0,Frio,- aberto há 77 dias; + porte 1000+; + cargo gerente; - setor Indústria
+LEA-007354,0,Frio,- aberto há 73 dias; - canal e-mail; - setor Indústria; - não pediu demo
+LEA-007305,0,Frio,- aberto há 76 dias; + porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007397,0,Frio,- aberto há 68 dias; - cargo analista; - canal e-mail; - não pediu demo
+LEA-007331,0,Frio,- aberto há 74 dias; - porte 1-10; + 13 visitas ao site; - cargo analista
+LEA-007296,0,Frio,- aberto há 77 dias; + porte 201-1000; - cargo analista; - não pediu demo
+LEA-007334,0,Frio,- aberto há 74 dias; - porte 1-10; + cargo gerente; - canal Google Ads
+LEA-007302,0,Frio,- aberto há 76 dias; - cargo analista; + porte 51-200; - canal Google Ads
+LEA-007387,0,Frio,- aberto há 69 dias; - porte 1-10; - cargo analista; - canal Google Ads
+LEA-007340,0,Frio,- aberto há 74 dias; - cargo analista; - não pediu demo; - porte 11-50
+LEA-007294,0,Frio,- aberto há 77 dias; - porte 1-10; + setor Tecnologia; - canal e-mail
+LEA-007288,0,Frio,- aberto há 77 dias; - cargo analista; + setor Serviços Financeiros; + 10 visitas ao site
+LEA-007330,0,Frio,- aberto há 74 dias; - porte 1-10; - 0 visitas ao site; + canal orgânico
+LEA-007290,0,Frio,- aberto há 77 dias; - não pediu demo; - porte 11-50; - 3 visitas ao site
+LEA-007337,0,Frio,- aberto há 74 dias; - cargo analista; - canal e-mail; - não pediu demo
+LEA-007339,0,Frio,- aberto há 74 dias; - porte 1-10; - cargo analista; - setor Educação
+LEA-007283,0,Frio,- aberto há 79 dias; - canal e-mail; - não pediu demo; - porte 11-50
+LEA-007325,0,Frio,- aberto há 75 dias; - porte 1-10; - cargo analista; - canal e-mail
+LEA-007285,0,Frio,- aberto há 78 dias; - porte 1-10; - cargo analista; - 0 visitas ao site
+LEA-007291,0,Frio,- aberto há 77 dias; - porte 1-10; - cargo analista; - 0 visitas ao site
+LEA-007147,0,Frio,- aberto há 90 dias; + cargo diretor; + porte 201-1000; - setor Indústria
+LEA-007148,0,Frio,- aberto há 90 dias; - cargo analista; - não pediu demo; - porte 11-50
+LEA-007149,0,Frio,- aberto há 90 dias; - porte 1-10; + setor Serviços Financeiros; + cargo gerente
+LEA-007150,0,Frio,- aberto há 90 dias; + cargo diretor; + porte 51-200; + canal orgânico
+LEA-007152,0,Frio,- aberto há 90 dias; - cargo analista; - canal e-mail; - não pediu demo
+LEA-007154,0,Frio,- aberto há 89 dias; - porte 1-10; + cargo diretor; + participou de webinar
+LEA-007155,0,Frio,- aberto há 89 dias; + cargo gerente; - não pediu demo; - porte 11-50
+LEA-007156,0,Frio,- aberto há 89 dias; + cargo gerente; - não pediu demo; - setor Agronegócio
+LEA-007157,0,Frio,- aberto há 89 dias; + cargo c-level; - canal Google Ads; - não pediu demo
+LEA-007158,0,Frio,- aberto há 89 dias; + pediu demo; - canal Google Ads; - 1 visitas ao site
+LEA-007159,0,Frio,- aberto há 89 dias; - cargo analista; + setor Serviços Financeiros; - canal Google Ads
+LEA-007161,0,Frio,- aberto há 89 dias; - cargo analista; + porte 51-200; - canal e-mail
+LEA-007162,0,Frio,- aberto há 89 dias; + cargo diretor; + 13 visitas ao site; + porte 51-200
+LEA-007163,0,Frio,- aberto há 89 dias; + canal indicação; + cargo diretor; - não pediu demo
+LEA-007165,0,Frio,- aberto há 89 dias; + cargo diretor; - canal Google Ads; - setor Educação
+LEA-007166,0,Frio,- aberto há 89 dias; + canal indicação; + porte 201-1000; - cargo analista
+LEA-007167,0,Frio,- aberto há 88 dias; + pediu demo; - cargo analista; - porte 11-50
+LEA-007168,0,Frio,- aberto há 88 dias; + porte 51-200; - canal e-mail; + cargo gerente
+LEA-007170,0,Frio,- aberto há 88 dias; + porte 201-1000; + setor Serviços Financeiros; - não pediu demo
+LEA-007171,0,Frio,- aberto há 88 dias; + pediu demo; - porte 1-10; + cargo gerente
+LEA-007172,0,Frio,- aberto há 88 dias; + porte 1000+; - canal e-mail; + cargo gerente
+LEA-007173,0,Frio,- aberto há 88 dias; + setor Tecnologia; - canal e-mail; - não pediu demo
+LEA-007175,0,Frio,- aberto há 88 dias; + cargo diretor; + porte 51-200; - canal e-mail
+LEA-007176,0,Frio,- aberto há 88 dias; - cargo analista; + porte 51-200; - canal Google Ads
+LEA-007177,0,Frio,- aberto há 88 dias; + pediu demo; - cargo analista; + setor Serviços Financeiros
+LEA-007180,0,Frio,- aberto há 88 dias; + cargo diretor; + setor Tecnologia; + 10 visitas ao site
+LEA-007181,0,Frio,- aberto há 88 dias; - porte 1-10; - cargo analista; + setor Serviços Financeiros
+LEA-007182,0,Frio,- aberto há 88 dias; + cargo c-level; - canal e-mail; - não pediu demo
+LEA-007183,0,Frio,- aberto há 88 dias; + pediu demo; - cargo analista; + porte 51-200
+LEA-007185,0,Frio,- aberto há 88 dias; - cargo analista; + canal orgânico; - não pediu demo
+LEA-007186,0,Frio,- aberto há 87 dias; - porte 1-10; - não pediu demo; - setor Agronegócio
+LEA-007187,0,Frio,- aberto há 87 dias; - porte 1-10; + setor Tecnologia; - não pediu demo
+LEA-007188,0,Frio,- aberto há 87 dias; + porte 1000+; - cargo analista; - setor Indústria
+LEA-007189,0,Frio,- aberto há 87 dias; - cargo analista; + porte 51-200; - não pediu demo
+LEA-007191,0,Frio,- aberto há 87 dias; - cargo analista; + porte 51-200; + 10 visitas ao site
+LEA-007192,0,Frio,- aberto há 87 dias; + canal indicação; + porte 51-200; + cargo gerente
+LEA-007193,0,Frio,- aberto há 87 dias; - cargo analista; + porte 51-200; - setor Indústria
+LEA-007194,0,Frio,- aberto há 87 dias; + cargo diretor; - canal Google Ads; - não pediu demo
+LEA-007195,0,Frio,- aberto há 87 dias; + cargo diretor; + setor Tecnologia; + porte 51-200
+LEA-007197,0,Frio,- aberto há 87 dias; - cargo analista; + participou de webinar; + porte 51-200
+LEA-007198,0,Frio,- aberto há 87 dias; + canal indicação; - porte 1-10; + cargo gerente
+LEA-007200,0,Frio,- aberto há 86 dias; - porte 1-10; + cargo gerente; - canal Google Ads
+LEA-007201,0,Frio,- aberto há 85 dias; - porte 1-10; + cargo c-level; - canal e-mail
+LEA-007204,0,Frio,- aberto há 85 dias; + pediu demo; + porte 201-1000; - cargo analista
+LEA-007205,0,Frio,- aberto há 85 dias; - cargo analista; + porte 51-200; - setor Educação
+LEA-007207,0,Frio,- aberto há 84 dias; - porte 1-10; - cargo analista; - canal e-mail
+LEA-007208,0,Frio,- aberto há 84 dias; - cargo analista; + porte 51-200; - setor Indústria
+LEA-007209,0,Frio,- aberto há 84 dias; - porte 1-10; - canal Google Ads; - não pediu demo
+LEA-007210,0,Frio,- aberto há 84 dias; + porte 51-200; - canal e-mail; - não pediu demo
+LEA-007213,0,Frio,- aberto há 84 dias; - canal e-mail; - não pediu demo; - setor Agronegócio
+LEA-007214,0,Frio,- aberto há 84 dias; - cargo analista; + setor Serviços Financeiros; - não pediu demo
+LEA-007215,0,Frio,- aberto há 84 dias; + porte 1000+; - cargo analista; + setor Serviços Financeiros
+LEA-007218,0,Frio,- aberto há 84 dias; - cargo analista; - não pediu demo; - porte 11-50
+LEA-007219,0,Frio,- aberto há 84 dias; - porte 1-10; + cargo gerente; - não pediu demo
+LEA-007220,0,Frio,- aberto há 83 dias; + canal indicação; + participou de webinar; + cargo gerente
+LEA-007221,0,Frio,- aberto há 83 dias; + canal indicação; - setor Indústria; - não pediu demo
+LEA-007222,0,Frio,- aberto há 83 dias; + setor Tecnologia; - cargo analista; - não pediu demo
+LEA-007223,0,Frio,- aberto há 83 dias; + setor Serviços Financeiros; - canal e-mail; + cargo gerente
+LEA-007227,0,Frio,- aberto há 83 dias; - porte 1-10; - canal e-mail; + cargo gerente
+LEA-007228,0,Frio,- aberto há 83 dias; - cargo analista; + canal orgânico; - não pediu demo
+LEA-007231,0,Frio,- aberto há 82 dias; + setor Serviços Financeiros; + cargo gerente; - canal Google Ads
+LEA-007233,0,Frio,- aberto há 82 dias; + porte 1000+; + participou de webinar; - não pediu demo
+LEA-007234,0,Frio,- aberto há 82 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007235,0,Frio,- aberto há 82 dias; - cargo analista; + porte 51-200; - canal Google Ads
+LEA-007236,0,Frio,- aberto há 82 dias; - cargo analista; + canal orgânico; - não pediu demo
+LEA-007237,0,Frio,- aberto há 82 dias; + canal indicação; + cargo diretor; - não pediu demo
+LEA-007238,0,Frio,- aberto há 82 dias; + porte 51-200; + cargo gerente; + 8 e-mails abertos
+LEA-007239,0,Frio,- aberto há 82 dias; + pediu demo; - cargo analista; - canal Google Ads
+LEA-007240,0,Frio,- aberto há 82 dias; - cargo analista; - setor Educação; - não pediu demo
+LEA-007241,0,Frio,- aberto há 82 dias; - porte 1-10; - cargo analista; - setor Educação
+LEA-007244,0,Frio,- aberto há 81 dias; + cargo gerente; - não pediu demo; - setor Agronegócio
+LEA-007245,0,Frio,- aberto há 81 dias; + cargo gerente; - setor Educação; + canal orgânico
+LEA-007246,0,Frio,- aberto há 81 dias; + canal indicação; + setor Tecnologia; - cargo analista
+LEA-007247,0,Frio,- aberto há 81 dias; - cargo analista; - canal e-mail; - não pediu demo
+LEA-007248,0,Frio,- aberto há 81 dias; - porte 1-10; + setor Serviços Financeiros; + cargo gerente
+LEA-007249,0,Frio,- aberto há 81 dias; - cargo analista; + canal orgânico; - não pediu demo
+LEA-007250,0,Frio,- aberto há 81 dias; - cargo analista; - setor Educação; - não pediu demo
+LEA-007251,0,Frio,- aberto há 81 dias; + porte 201-1000; + participou de webinar; - canal e-mail
+LEA-007253,0,Frio,- aberto há 81 dias; + pediu demo; - porte 1-10; - cargo analista
+LEA-007254,0,Frio,- aberto há 81 dias; + porte 201-1000; - cargo analista; - canal Google Ads
+LEA-007255,0,Frio,- aberto há 81 dias; + pediu demo; - cargo analista; + porte 51-200
+LEA-007256,0,Frio,- aberto há 81 dias; + porte 201-1000; - cargo analista; - não pediu demo
+LEA-007257,0,Frio,- aberto há 81 dias; + cargo diretor; + setor Serviços Financeiros; - canal e-mail
+LEA-007258,0,Frio,- aberto há 81 dias; + porte 201-1000; + participou de webinar; - canal e-mail
+LEA-007259,0,Frio,- aberto há 81 dias; - cargo analista; - canal Google Ads; - não pediu demo
+LEA-007261,0,Frio,- aberto há 81 dias; - porte 1-10; + 10 visitas ao site; - canal Google Ads
+LEA-007262,0,Frio,- aberto há 81 dias; + porte 51-200; + cargo gerente; - não pediu demo
+LEA-007263,0,Frio,- aberto há 81 dias; + porte 51-200; - canal e-mail; + cargo gerente
+LEA-007265,0,Frio,- aberto há 81 dias; - porte 1-10; - cargo analista; - canal Google Ads
+LEA-007266,0,Frio,- aberto há 81 dias; + porte 201-1000; - cargo analista; + setor Serviços Financeiros
+LEA-007267,0,Frio,- aberto há 81 dias; - cargo analista; - canal e-mail; - não pediu demo
+LEA-007268,0,Frio,- aberto há 81 dias; + cargo gerente; - não pediu demo; - porte 11-50
+LEA-007271,0,Frio,- aberto há 80 dias; + porte 201-1000; - cargo analista; - não pediu demo
+LEA-007275,0,Frio,- aberto há 80 dias; - cargo analista; - setor Indústria; - não pediu demo
+LEA-007276,0,Frio,- aberto há 80 dias; + porte 51-200; + cargo gerente; + canal orgânico
+LEA-007279,0,Frio,- aberto há 80 dias; + canal indicação; + porte 201-1000; - não pediu demo
+LEA-007282,0,Frio,- aberto há 80 dias; + porte 201-1000; - cargo analista; - canal e-mail
