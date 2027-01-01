@@ -17,7 +17,7 @@ jobs:
     environment: producao
     steps:
       - uses: actions/checkout@v7
-      - uses: aws-actions/configure-aws-credentials@v5
+      - uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: ${{ vars.AWS_PAPEL }}
           aws-region: ${{ vars.AWS_REGIAO }}
